@@ -8,7 +8,7 @@ The reporting points to communication and professionalism as the sticking points
 
 So the message to a 22-year-old is basically: figure out the human skills on your own, and do it fast, while AI raises the bar on everything else.
 
-I have spent fifteen years working on precisely these skills, and I will say the thing no one seems to say out loud:
+I have spent more than twenty years working on precisely these skills, and I will say the thing no one seems to say out loud:
 
 Communication, presence, and professionalism are not personality traits. They are skills. Which means they can be taught, practiced, and built, by anyone willing to do the work.
 

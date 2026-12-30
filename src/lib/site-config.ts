@@ -12,7 +12,7 @@ export const siteConfig = {
     substack: "https://beremarkablebook.substack.com",
     title:
       "Professional development coach and author of the forthcoming Be Remarkable",
-    bio: "For more than 15 years, Rebecca Keen has helped professionals at every career stage build storytelling, leadership, executive presence, and the human skills that AI cannot replace.",
+    bio: "For more than 20 years, Rebecca Keen has helped professionals at every career stage build storytelling, leadership, executive presence, and the human skills that AI cannot replace.",
     expertise: [
       "Professional development",
       "Storytelling for professionals",

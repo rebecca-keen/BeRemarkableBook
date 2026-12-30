@@ -45,6 +45,6 @@ That is what Be Remarkable is about: developing the substance that makes you sta
 
 ---
 
-*I am Rebecca Keen. For more than fifteen years I have helped professionals at every stage develop the storytelling, leadership, presence, and critical thinking that AI cannot replace. This newsletter is where I share that work in the open.*
+*I am Rebecca Keen. For more than twenty years I have helped professionals at every stage develop the storytelling, leadership, presence, and critical thinking that AI cannot replace. This newsletter is where I share that work in the open.*
 
 **Subscribe** for practical, honest writing on developing the skills that make you remarkable. And if you want to be first when the field guide and workshops launch, [join the waitlist here](https://beremarkablebook.com/#waitlist).

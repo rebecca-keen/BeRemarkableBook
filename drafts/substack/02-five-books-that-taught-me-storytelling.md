@@ -58,6 +58,6 @@ That is the part that is still, stubbornly, yours. As polished words get cheaper
 
 ---
 
-*I am Rebecca Keen. For more than fifteen years I have helped professionals at every stage build the storytelling, leadership, presence, and critical thinking that AI cannot replace.*
+*I am Rebecca Keen. For more than twenty years I have helped professionals at every stage build the storytelling, leadership, presence, and critical thinking that AI cannot replace.*
 
 If this was useful, **subscribe** for more on standing out with substance, and learn more about the work at [beremarkablebook.com](https://beremarkablebook.com). Want to be first when the field guide and workshops launch? [Join the waitlist here](https://beremarkablebook.com/#waitlist).

@@ -205,7 +205,7 @@ export default function Home() {
           </h2>
           <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground md:text-lg">
             <p>
-              I&apos;m Rebecca Keen. For more than 15 years I&apos;ve coached and
+              I&apos;m Rebecca Keen. For more than 20 years I&apos;ve coached and
               trained people, from interns on day one to leaders in the C-suite.
             </p>
             <p>

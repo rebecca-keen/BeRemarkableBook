@@ -46,6 +46,6 @@ You are not a natural at this yet. Neither was anyone you admire. It is a skill,
 
 ---
 
-*I am Rebecca Keen. For more than fifteen years I have helped professionals at every stage develop the storytelling, leadership, presence, and critical thinking that AI cannot replace.*
+*I am Rebecca Keen. For more than twenty years I have helped professionals at every stage develop the storytelling, leadership, presence, and critical thinking that AI cannot replace.*
 
 If you want help building this for real, [here is how we can work together](https://beremarkablebook.com/#work-with-me). And **subscribe** for the next skill in the series, or [join the waitlist](https://beremarkablebook.com/#waitlist) to be first when the field guide and workshops launch.
