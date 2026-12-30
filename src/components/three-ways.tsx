@@ -38,7 +38,7 @@ const ways: {
     eyebrow: "Bring it to your team",
     title: "Learn it live with me",
     description:
-      "Book me to teach The Remarkable Presentation at your university, company, or event, as a talk, a workshop, or a full week.",
+      "Book me to teach The Remarkable Presentation at your university, company, or event, over 5 days, about 90 minutes a day. Workshops and talks, too.",
     href: "/speaking",
     cta: "Book me",
   },

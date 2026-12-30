@@ -49,7 +49,7 @@ const links: LinkItem[] = [
   {
     href: "/speaking",
     label: "Book me to speak",
-    sub: "Talks, workshops, and week-long programs",
+    sub: "5-day program, workshops, and talks",
   },
   {
     href: siteConfig.author.linkedin,

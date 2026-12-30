@@ -27,7 +27,7 @@ const faqItems: FaqItem[] = [
   {
     question: "Can you teach this at my university or company?",
     answer:
-      "Yes. I teach The Remarkable Presentation as a talk, a workshop, or a full week. Tell me about your group and I will put together a quote.",
+      "Yes. I teach The Remarkable Presentation as a 5-day program, about 90 minutes a day. I can also do a single workshop or a talk. Tell me about your group and I will put together a quote.",
   },
 ];
 

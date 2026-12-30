@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
 
 const description =
-  "Book Rebecca Keen to teach The Remarkable Presentation at your company, campus, or event, as a talk, a workshop, or a week-long program.";
+  "Book Rebecca Keen to teach The Remarkable Presentation at your company, campus, or event, as a 5-day program of about 90 minutes a day, a workshop, or a talk.";
 
 export const metadata: Metadata = {
   title: "Book Rebecca to Speak",
@@ -22,16 +22,16 @@ export const metadata: Metadata = {
 
 const formats = [
   {
+    title: "The 5-day program",
+    text: "Five days, about 90 minutes a day, at your workplace or university. Each day builds on the last, and people still have time for work or class.",
+  },
+  {
     title: "A talk",
     text: "For conferences, campus events, and team meetings. One clear idea, told well, with something people can use the same day.",
   },
   {
     title: "A workshop",
     text: "For teams and cohorts. People bring a real presentation, work on it in the room, and leave with a better one.",
-  },
-  {
-    title: "The full week",
-    text: "The complete program. Each day builds on the last, from finding the idea to delivering it with confidence.",
   },
 ];
 
@@ -74,7 +74,7 @@ const inquiryBody = [
   "Date or timeframe:",
   "In person or virtual:",
   "Group size and who they are:",
-  "Format (talk, workshop, or full week):",
+  "Format (5-day program, workshop, or talk):",
   "What we'd like people to do differently afterward:",
   "",
 ].join("\r\n");
