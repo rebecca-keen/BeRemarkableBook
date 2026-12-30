@@ -19,6 +19,7 @@ import { SubstackIcon } from "@/components/icons/substack-icon";
 
 import { StructuredData } from "@/components/structured-data";
 import { SubstackSubscribe } from "@/components/substack-subscribe";
+import { ThreeWays } from "@/components/three-ways";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -60,7 +61,7 @@ const faqItems: FaqItem[] = [
 ];
 
 const heroValueProps = [
-  "Professional development for every stage",
+  "Built for your first years, useful at every stage",
   "Six capability areas that compound over time",
   "Book, workshops, and guides, not courses alone",
   "15 years developing professionals who stand out",
@@ -164,9 +165,9 @@ const skills = [
 
 const audienceCategories = [
   {
-    title: "Early career",
+    title: "Students and new grads",
     description:
-      "Launching your first role or building professional presence from the ground up. Interviews, first teams, and the moments that set your trajectory.",
+      "Career fairs, first interviews, internships, and first jobs. Learn how to tell your story before you have a long resume to lean on.",
   },
   {
     title: "Job changers",
@@ -254,7 +255,7 @@ export default function Home() {
             <div className="grid items-end gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
               <div>
                 <p className="text-xs font-semibold tracking-[0.24em] text-hero-foreground/55 uppercase">
-                  Guides and workbooks available now
+                  For students, new grads, and early careers
                 </p>
                 <h1
                   id="hero-heading"
@@ -266,11 +267,10 @@ export default function Home() {
                   </span>
                 </h1>
                 <p className="mt-7 max-w-xl text-lg leading-relaxed text-hero-foreground/72 md:text-xl">
-                  Professional development coaching through the book,
-                  workshops, and practical guides. Build storytelling,
-                  leadership, executive presence, and critical thinking that
-                  help you stand out with substance at any career stage when AI
-                  is everywhere.
+                  Your first interview, your first presentation, your first real
+                  job. Learn how to say it so they remember you, from a coach who
+                  has taught more than 600 interns, graduates, and early-career
+                  professionals, and the managers and directors they work for.
                 </p>
                 <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                   {heroValueProps.map((point) => (
@@ -286,24 +286,27 @@ export default function Home() {
                     </li>
                   ))}
                 </ul>
-                <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                   <Button
                     asChild
                     size="lg"
-                    className="h-12 rounded-md bg-accent px-7 text-base font-semibold text-accent-foreground hover:bg-accent/90"
+                    className="h-12 rounded-md bg-accent px-6 text-base font-semibold text-accent-foreground hover:bg-accent/90"
                   >
-                    <a href="/workbooks">
-                      Shop the workbooks · from $39
-                      <ArrowRight className="size-4" aria-hidden="true" />
-                    </a>
+                    <a href="/book">The book</a>
                   </Button>
                   <Button
                     asChild
-                    variant="outline"
                     size="lg"
-                    className="h-12 rounded-md border-hero-foreground/20 bg-transparent px-7 text-base text-hero-foreground hover:bg-hero-foreground/8 hover:text-hero-foreground"
+                    className="h-12 rounded-md bg-accent px-6 text-base font-semibold text-accent-foreground hover:bg-accent/90"
                   >
-                    <a href="/guides">Read the free guides</a>
+                    <a href="/workbooks">The workbooks</a>
+                  </Button>
+                  <Button
+                    asChild
+                    size="lg"
+                    className="h-12 rounded-md bg-accent px-6 text-base font-semibold text-accent-foreground hover:bg-accent/90"
+                  >
+                    <a href="/speaking">Book Rebecca</a>
                   </Button>
                 </div>
               </div>
@@ -350,84 +353,36 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-20">
             <div className="max-w-2xl">
               <p className="section-label">Start here</p>
-              <h2 className="section-title mt-4">What&apos;s available now</h2>
+              <h2 className="section-title mt-4">
+                Read it. Practice it. Learn it live.
+              </h2>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
-                Start free, then go deeper when you are ready. The full book is
-                on the way.
+                Three ways to become the person they remember. Choose one, or
+                use them together.
               </p>
             </div>
 
-            <div className="mt-10 grid gap-6 md:grid-cols-3">
-              <div className="flex flex-col rounded-lg border border-border/80 bg-card p-7">
-                <p className="text-xs font-semibold tracking-[0.18em] text-accent uppercase">
-                  Free
-                </p>
-                <h3 className="mt-4 font-heading text-xl text-foreground md:text-2xl">
-                  Guides &amp; Chapter 1
-                </h3>
-                <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground md:text-base">
-                  Six practical guides on the human skills AI cannot replace,
-                  plus the free first chapter of the book. Read them now, no
-                  signup required.
-                </p>
-                <div className="mt-6 flex flex-col items-start gap-3">
-                  <Button asChild className="rounded-md">
-                    <a href="/guides">
-                      Read the free guides
-                      <ArrowRight className="size-4" aria-hidden="true" />
-                    </a>
-                  </Button>
-                  <Button asChild variant="link" className="h-auto justify-start p-0">
-                    <a href="/book/chapter-1">Read Chapter 1 now</a>
-                  </Button>
-                </div>
-              </div>
-
-              <div className="flex flex-col rounded-lg border border-accent/40 bg-card p-7">
-                <p className="text-xs font-semibold tracking-[0.18em] text-accent uppercase">
-                  Available now
-                </p>
-                <h3 className="mt-4 font-heading text-xl text-foreground md:text-2xl">
-                  Workbooks
-                </h3>
-                <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground md:text-base">
-                  Put the guides into practice with printable workbooks:
-                  self-assessments, exercises, and action plans. $39 each, or
-                  all six for $99.
-                </p>
-                <div className="mt-6">
-                  <Button asChild className="rounded-md">
-                    <a href="/workbooks">
-                      Shop workbooks
-                      <ArrowRight className="size-4" aria-hidden="true" />
-                    </a>
-                  </Button>
-                </div>
-              </div>
-
-              <div className="flex flex-col rounded-lg border border-border/80 bg-card p-7">
-                <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
-                  Coming soon
-                </p>
-                <h3 className="mt-4 font-heading text-xl text-foreground md:text-2xl">
-                  The book
-                </h3>
-                <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground md:text-base">
-                  The Substack gives you practical advice today. The book drills
-                  down deeper. Be Remarkable is coming to Amazon soon, with
-                  workshops to follow. Follow along on Substack to hear the
-                  moment it lands.
-                </p>
-                <div className="mt-6">
-                  <Button asChild variant="outline" className="rounded-md">
-                    <a href="#waitlist">
-                      Read on Substack
-                      <ArrowRight className="size-4" aria-hidden="true" />
-                    </a>
-                  </Button>
-                </div>
-              </div>
+            <div className="mt-10">
+              <ThreeWays />
             </div>
+
+            <p className="mt-8 text-base text-muted-foreground">
+              Want to try it first?{" "}
+              <a
+                href="/guides"
+                className="font-medium text-foreground underline underline-offset-4 hover:text-accent"
+              >
+                Read the free guides
+              </a>{" "}
+              or{" "}
+              <a
+                href="/book/chapter-1"
+                className="font-medium text-foreground underline underline-offset-4 hover:text-accent"
+              >
+                a free chapter of the book
+              </a>
+              .
+            </p>
           </div>
         </section>
 
@@ -849,8 +804,7 @@ export default function Home() {
                     high.
                   </p>
                   <p>
-                    Be Remarkable is not a side project or a rebrand of
-                    executive coaching. It is the work I have been doing all
+                    Be Remarkable is not a rebrand of executive coaching. It is the work I have been doing all
                     along, now shaped into the book, workshops, and
                     practical guides for pivotal career moments at any stage,
                     not only when you are starting out.
@@ -978,7 +932,7 @@ export default function Home() {
                       className="mt-1 size-4 shrink-0 text-accent"
                       aria-hidden="true"
                     />
-                    Practical workbooks from $99
+                    Practical workbooks from $39
                   </li>
                   <li className="flex gap-3">
                     <Check
@@ -1068,7 +1022,14 @@ export default function Home() {
                   </Button>
                 </div>
                 <p className="mt-4 text-xs text-hero-foreground/60">
-                  Custom, retainer-based engagements.
+                  Need a single talk or workshop?{" "}
+                  <a
+                    href="/speaking"
+                    className="underline underline-offset-4 hover:text-hero-foreground"
+                  >
+                    Book Rebecca
+                  </a>
+                  . Reach out for pricing.
                 </p>
               </div>
             </div>

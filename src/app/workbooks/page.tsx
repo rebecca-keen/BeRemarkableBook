@@ -14,6 +14,7 @@ import Link from "next/link";
 
 import { BuyWorkbookButton } from "@/components/buy-workbook-button";
 import { DownloadWorkbookButton } from "@/components/download-workbook-button";
+import { ThreeWays } from "@/components/three-ways";
 import { Button } from "@/components/ui/button";
 import { capabilityOrder } from "@/lib/guides";
 import { siteConfig } from "@/lib/site-config";
@@ -51,6 +52,24 @@ const capabilityIcons: Record<WorkbookCapability, LucideIcon> = {
   "Critical Thinking": Brain,
   "Emerging Leaders": TrendingUp,
 };
+
+const startHere = [
+  {
+    situation: "Interviewing?",
+    label: "Storytelling",
+    slug: "storytelling-workbook",
+  },
+  {
+    situation: "New manager?",
+    label: "Emerging Leaders",
+    slug: "emerging-leaders-workbook",
+  },
+  {
+    situation: "Getting pushback in meetings?",
+    label: "Executive Presence",
+    slug: "executive-presence-workbook",
+  },
+];
 
 type WorkbooksPageProps = {
   searchParams: Promise<{ owner?: string }>;
@@ -132,6 +151,59 @@ export default async function WorkbooksPage({ searchParams }: WorkbooksPageProps
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </Button>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 pt-12 md:px-8 md:pt-16">
+        <div className="rounded-lg border border-accent/40 bg-card p-7 md:p-8">
+          <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div className="max-w-xl">
+              <p className="text-xs font-semibold tracking-[0.18em] text-accent uppercase">
+                Best value
+              </p>
+              <h2 className="mt-4 font-heading text-xl leading-snug text-foreground md:text-2xl">
+                Get all six workbooks
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:text-base">
+                Every capability in one bundle: storytelling, leadership,
+                executive presence, leadership through AI, critical thinking,
+                and emerging leaders.
+              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-4 text-xs text-muted-foreground">
+                <span>6 workbooks</span>
+                <span className="font-medium text-foreground">
+                  ${BUNDLE_PRICE_USD}
+                </span>
+                <span className="text-muted-foreground/70 line-through">$234</span>
+              </div>
+            </div>
+            <div className="shrink-0">
+              <BuyWorkbookButton
+                bundle
+                priceUsd={BUNDLE_PRICE_USD}
+                checkoutConfigured={bundleConfigured}
+                label={`Get all six · $${BUNDLE_PRICE_USD}`}
+              />
+            </div>
+          </div>
+          <div className="mt-6 border-t border-border/70 pt-5">
+            <p className="text-sm font-medium text-foreground">
+              Not sure where to start?
+            </p>
+            <ul className="mt-3 grid gap-3 text-sm text-muted-foreground sm:grid-cols-3">
+              {startHere.map((item) => (
+                <li key={item.slug}>
+                  {item.situation}{" "}
+                  <Link
+                    href={`/workbooks/${item.slug}`}
+                    className="font-medium text-foreground underline-offset-4 hover:text-accent hover:underline"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
@@ -222,41 +294,6 @@ export default async function WorkbooksPage({ searchParams }: WorkbooksPageProps
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 pb-8 md:px-8 md:pb-12">
-        <div className="rounded-lg border border-accent/40 bg-card p-7 md:p-8">
-          <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-            <div className="max-w-xl">
-              <p className="text-xs font-semibold tracking-[0.18em] text-accent uppercase">
-                Best value
-              </p>
-              <h2 className="mt-4 font-heading text-xl leading-snug text-foreground md:text-2xl">
-                Get all six workbooks
-              </h2>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:text-base">
-                Every capability in one bundle: storytelling, leadership,
-                executive presence, leadership through AI, critical thinking,
-                and emerging leaders.
-              </p>
-              <div className="mt-5 flex flex-wrap items-center gap-4 text-xs text-muted-foreground">
-                <span>6 workbooks</span>
-                <span className="font-medium text-foreground">
-                  ${BUNDLE_PRICE_USD}
-                </span>
-                <span className="text-muted-foreground/70 line-through">$234</span>
-              </div>
-            </div>
-            <div className="shrink-0">
-              <BuyWorkbookButton
-                bundle
-                priceUsd={BUNDLE_PRICE_USD}
-                checkoutConfigured={bundleConfigured}
-                label={`Get all six · $${BUNDLE_PRICE_USD}`}
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="border-t border-border/70 bg-[linear-gradient(180deg,oklch(0.985_0.006_85),oklch(0.965_0.014_78))]">
         <div className="mx-auto max-w-3xl px-6 py-16 text-center md:px-8 md:py-20">
           <p className="section-label">Guides vs workbooks</p>
@@ -275,6 +312,11 @@ export default async function WorkbooksPage({ searchParams }: WorkbooksPageProps
             </Link>
           </Button>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-24">
+        <h2 className="section-title mb-10">Go further</h2>
+        <ThreeWays exclude="workbooks" />
       </section>
     </div>
   );

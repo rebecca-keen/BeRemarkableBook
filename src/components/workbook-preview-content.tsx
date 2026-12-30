@@ -5,12 +5,13 @@ type WorkbookPreviewContentProps = {
 };
 
 function formatSourceNames(workbook: Workbook): string {
-  const names = workbook.sources
-    .map((source) => {
+  const allNames = workbook.sources
+    .flatMap((source) => {
       const match = source.citation.match(/^([^,(]+)/);
-      return match?.[1]?.trim();
+      return match?.[1]?.trim().split(" and ") ?? [];
     })
     .filter(Boolean);
+  const names = [...new Set(allNames)];
 
   if (names.length === 0) {
     return "Research-backed frameworks from leaders in the field.";

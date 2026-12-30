@@ -137,6 +137,27 @@ export const guides: Guide[] = [
       {
         type: "heading",
         level: 3,
+        text: "Tell me about yourself: Present, Proof, Future",
+      },
+      {
+        type: "paragraph",
+        text: "\"Tell me about yourself\" is not a request to recite your résumé. They have read it. Answer in three beats, in about ninety seconds.",
+      },
+      {
+        type: "list",
+        items: [
+          "Present: what you do now and the problem you solve.",
+          "Proof: one specific story that shows it. Use CLEAR to build it.",
+          "Future: why this role is the obvious next chapter.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Skip the chronology. You are not summarizing your past. You are making your future easy to picture.",
+      },
+      {
+        type: "heading",
+        level: 3,
         text: "Meetings",
       },
       {
@@ -551,11 +572,11 @@ export const guides: Guide[] = [
       {
         type: "heading",
         level: 3,
-        text: "Plan for the pushback",
+        text: "Plan for the pushback: Pause, name, answer",
       },
       {
         type: "paragraph",
-        text: "Decide in advance how you will handle a challenge. When someone pushes back, use: pause, acknowledge, answer. \"That is a fair push. The reason I see it this way is...\" You do not need to win the exchange. You need to stay composed inside it. That is gravitas in action.",
+        text: "Decide in advance how you will handle a challenge. Most people speed up, over-explain, and defend everything at once. Do the opposite. Pause. Name the question underneath the question. Then answer in one sentence before you add detail. \"You are asking whether the timeline holds. It holds, and here is why.\" You do not need to win the exchange. You need to stay composed inside it. That is gravitas in action.",
       },
       {
         type: "heading",

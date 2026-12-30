@@ -57,6 +57,20 @@ const styles = StyleSheet.create({
     marginBottom: 8,
     lineHeight: 1.3,
   },
+  lead: {
+    fontFamily: "Helvetica-Bold",
+  },
+  listItem: {
+    flexDirection: "row",
+    marginBottom: 6,
+  },
+  listMarker: {
+    width: 18,
+  },
+  listText: {
+    flex: 1,
+    lineHeight: 1.55,
+  },
   paragraph: {
     marginBottom: 10,
     lineHeight: 1.55,
@@ -84,10 +98,38 @@ const styles = StyleSheet.create({
 function SectionBlock({ section }: { section: BookSection }) {
   if (section.type === "heading") {
     if (section.level === 2) {
-      return <Text style={styles.h2}>{sanitizePdfText(section.text)}</Text>;
+      return (
+        <Text style={styles.h2} minPresenceAhead={60}>
+          {sanitizePdfText(section.text)}
+        </Text>
+      );
     }
 
-    return <Text style={styles.h3}>{sanitizePdfText(section.text)}</Text>;
+    return (
+      <Text style={styles.h3} minPresenceAhead={60}>
+        {sanitizePdfText(section.text)}
+      </Text>
+    );
+  }
+
+  if (section.type === "list") {
+    return (
+      <View style={{ marginBottom: 8 }}>
+        {section.items.map((item, index) => (
+          <View key={item.text} style={styles.listItem} wrap={false}>
+            <Text style={styles.listMarker}>
+              {section.ordered ? `${index + 1}.` : "\u2022"}
+            </Text>
+            <Text style={styles.listText}>
+              {item.lead ? (
+                <Text style={styles.lead}>{sanitizePdfText(item.lead)} </Text>
+              ) : null}
+              {sanitizePdfText(item.text)}
+            </Text>
+          </View>
+        ))}
+      </View>
+    );
   }
 
   if (section.type === "blockquote") {
@@ -104,38 +146,16 @@ function SectionBlock({ section }: { section: BookSection }) {
   }
 
   return (
-    <Text style={styles.paragraph}>{sanitizePdfText(section.text)}</Text>
+    <Text style={styles.paragraph}>
+      {section.lead ? (
+        <Text style={styles.lead}>{sanitizePdfText(section.lead)} </Text>
+      ) : null}
+      {sanitizePdfText(section.text)}
+    </Text>
   );
 }
 
-function splitSectionsIntoPages(sections: BookSection[]): BookSection[][] {
-  const pages: BookSection[][] = [[]];
-  let currentWeight = 0;
-  const maxWeight = 42;
-
-  for (const section of sections) {
-    const weight =
-      section.type === "paragraph"
-        ? Math.max(1, Math.ceil(section.text.length / 320))
-        : section.type === "blockquote"
-          ? Math.max(2, Math.ceil(section.text.length / 240))
-          : 2;
-
-    if (currentWeight + weight > maxWeight && pages[pages.length - 1].length > 0) {
-      pages.push([]);
-      currentWeight = 0;
-    }
-
-    pages[pages.length - 1].push(section);
-    currentWeight += weight;
-  }
-
-  return pages;
-}
-
 export function BookChapterPdfDocument({ chapter }: { chapter: BookChapter }) {
-  const contentPages = splitSectionsIntoPages(chapter.sections);
-
   return (
     <Document
       title={`${chapter.bookTitle} - Chapter ${chapter.number}: ${chapter.title}`}
@@ -147,21 +167,10 @@ export function BookChapterPdfDocument({ chapter }: { chapter: BookChapter }) {
         <Text style={styles.chapterNumber}>Chapter {chapter.number}</Text>
         <Text style={styles.title}>{sanitizePdfText(chapter.title)}</Text>
         <Text style={styles.subtitle}>{sanitizePdfText(chapter.subtitle)}</Text>
-        {contentPages[0]?.map((section, index) => (
-          <SectionBlock key={`p0-${section.type}-${index}`} section={section} />
+        {chapter.sections.map((section, index) => (
+          <SectionBlock key={`${section.type}-${index}`} section={section} />
         ))}
       </Page>
-
-      {contentPages.slice(1).map((pageSections, pageIndex) => (
-        <Page key={`page-${pageIndex + 1}`} size="LETTER" style={styles.page}>
-          {pageSections.map((section, index) => (
-            <SectionBlock
-              key={`p${pageIndex + 1}-${section.type}-${index}`}
-              section={section}
-            />
-          ))}
-        </Page>
-      ))}
     </Document>
   );
 }

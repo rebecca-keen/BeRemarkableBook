@@ -7,13 +7,15 @@ import { workbooks } from "@/lib/workbooks";
 // Date each page's content last changed. Update the matching entry when you
 // edit a page so search engines see an accurate "last updated" date.
 const lastUpdated = {
-  home: "2026-09-12",
-  guides: "2026-09-12",
-  workbooks: "2026-08-22",
+  home: "2026-12-30",
+  guides: "2026-12-27",
+  workbooks: "2026-12-30",
   professionalDevelopment: "2026-09-06",
   professionalDevelopmentForNewGrads: "2026-09-06",
   organizations: "2026-08-18",
-  bookChapter1: "2026-08-18",
+  book: "2026-12-30",
+  speaking: "2026-12-30",
+  bookChapter1: "2026-12-27",
   privacy: "2026-08-22",
   terms: "2026-08-24",
   refund: "2026-08-22",
@@ -72,6 +74,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(lastUpdated.organizations),
       changeFrequency: "monthly",
       priority: 0.9,
+    },
+    {
+      url: `${siteConfig.url}/book`,
+      lastModified: new Date(lastUpdated.book),
+      changeFrequency: "weekly",
+      priority: 0.95,
+    },
+    {
+      url: `${siteConfig.url}/speaking`,
+      lastModified: new Date(lastUpdated.speaking),
+      changeFrequency: "monthly",
+      priority: 0.95,
     },
     {
       url: `${siteConfig.url}/book/chapter-1`,

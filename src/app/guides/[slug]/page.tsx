@@ -12,6 +12,7 @@ import {
   guides,
 } from "@/lib/guides";
 import { siteConfig } from "@/lib/site-config";
+import { workbooks } from "@/lib/workbooks";
 
 type GuidePageProps = {
   params: Promise<{ slug: string }>;
@@ -58,6 +59,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
     notFound();
   }
 
+  const workbook = workbooks.find(
+    (item) => item.relatedGuideSlug === guide.slug,
+  );
   const otherGuides = guides.filter((item) => item.slug !== guide.slug);
 
   return (
@@ -99,7 +103,25 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <div className="mx-auto max-w-3xl px-6 py-12 md:px-8 md:py-16">
           <GuideContent sections={guide.sections} />
 
-          <div className="mt-16 rounded-lg border border-border/80 bg-secondary/35 p-7 md:p-9">
+          {workbook ? (
+            <div className="mt-16 rounded-lg border border-accent/40 bg-card p-7 md:p-9">
+              <p className="section-label">Practice this</p>
+              <h2 className="mt-4 font-heading text-2xl text-foreground md:text-3xl">
+                {workbook.title}
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
+                {workbook.description}
+              </p>
+              <Button asChild size="lg" className="mt-6 rounded-md">
+                <Link href={`/workbooks/${workbook.slug}`}>
+                  See the workbook · ${workbook.priceUsd}
+                  <ArrowRight className="size-4" aria-hidden="true" />
+                </Link>
+              </Button>
+            </div>
+          ) : null}
+
+          <div className="mt-6 rounded-lg border border-border/80 bg-secondary/35 p-7 md:p-9">
             <p className="section-label">Keep building</p>
             <h2 className="mt-4 font-heading text-2xl text-foreground md:text-3xl">
               Want more guides like this?
@@ -108,7 +130,12 @@ export default async function GuidePage({ params }: GuidePageProps) {
               I share practical advice on storytelling, leadership, executive
               presence, and more on my Substack. Subscribe and read along.
             </p>
-            <Button asChild size="lg" className="mt-6 rounded-md">
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="mt-6 rounded-md"
+            >
               <Link href="/#waitlist">
                 Subscribe
                 <ArrowRight className="size-4" aria-hidden="true" />

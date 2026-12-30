@@ -8,15 +8,12 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { href: "/#why-different", label: "Why us" },
-  { href: "/#mission", label: "Mission" },
-  { href: "/#skills", label: "Skills" },
-  { href: "/guides", label: "Guides" },
+  { href: "/book", label: "The book" },
   { href: "/workbooks", label: "Workbooks" },
+  { href: "/speaking", label: "Speaking" },
+  { href: "/guides", label: "Free guides" },
+  { href: "/organizations", label: "For teams" },
   { href: "/#about", label: "About" },
-  { href: "/#work-with-me", label: "Work with me" },
-  { href: "/#faq", label: "FAQ" },
-  { href: "/#waitlist", label: "Substack" },
 ];
 
 export function SiteHeader() {
@@ -91,7 +88,7 @@ export function SiteHeader() {
             </a>
           ))}
           <Button asChild className="mt-2 w-full rounded-md">
-            <a href="#waitlist" onClick={() => setOpen(false)}>
+            <a href="/#waitlist" onClick={() => setOpen(false)}>
               Subscribe
             </a>
           </Button>

@@ -7,12 +7,18 @@ import Link from "next/link";
 
 const footerLinks = {
   explore: [
+    { href: "/book", label: "The book" },
+    { href: "/workbooks", label: "Workbooks" },
+    { href: "/speaking", label: "Speaking" },
+    {
+      href: "/professional-development-for-new-grads",
+      label: "For new grads",
+    },
     { href: "/professional-development", label: "Professional development" },
     { href: "/#why-different", label: "Why us" },
     { href: "/#mission", label: "Mission" },
     { href: "/#skills", label: "Skills" },
     { href: "/guides", label: "Guides" },
-    { href: "/workbooks", label: "Workbooks" },
     { href: "/#faq", label: "FAQ" },
     { href: "/#about", label: "About" },
     { href: "/#work-with-me", label: "Work with me" },
