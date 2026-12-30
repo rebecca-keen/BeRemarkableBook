@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 
+import { BrandMark } from "@/components/brand-mark";
 import { LinkedinIcon } from "@/components/icons/linkedin-icon";
 import { SubstackIcon } from "@/components/icons/substack-icon";
 import { siteConfig } from "@/lib/site-config";
@@ -47,9 +47,9 @@ const links: LinkItem[] = [
     icon: "substack",
   },
   {
-    href: "/#work-with-me",
-    label: "Work with me",
-    sub: "1:1 coaching and team workshops",
+    href: "/speaking",
+    label: "Book me to speak",
+    sub: "Talks, workshops, and week-long programs",
   },
   {
     href: siteConfig.author.linkedin,
@@ -63,16 +63,7 @@ const links: LinkItem[] = [
 export default function LinksPage() {
   return (
     <div className="mx-auto flex w-full max-w-md flex-col items-center px-6 py-14 md:py-20">
-      <div className="relative size-24 overflow-hidden rounded-full border-2 border-accent/30 bg-background shadow-sm">
-        <Image
-          src={siteConfig.author.image}
-          alt={`Portrait of ${siteConfig.author.name}`}
-          fill
-          sizes="96px"
-          className="object-cover object-[center_20%]"
-          priority
-        />
-      </div>
+      <BrandMark />
       <h1 className="mt-5 font-heading text-2xl text-foreground">
         {siteConfig.author.name}
       </h1>

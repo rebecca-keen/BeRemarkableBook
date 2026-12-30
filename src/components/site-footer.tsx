@@ -15,13 +15,9 @@ const footerLinks = {
       label: "For new grads",
     },
     { href: "/professional-development", label: "Professional development" },
-    { href: "/#why-different", label: "Why us" },
-    { href: "/#mission", label: "Mission" },
-    { href: "/#skills", label: "Skills" },
     { href: "/guides", label: "Guides" },
     { href: "/#faq", label: "FAQ" },
     { href: "/#about", label: "About" },
-    { href: "/#work-with-me", label: "Work with me" },
     { href: "/organizations", label: "For organizations" },
   ],
   connect: [
@@ -56,9 +52,8 @@ export function SiteFooter() {
               <p className="font-heading text-lg">Be Remarkable</p>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-hero-foreground/70">
-              Professional development through the book, workshops, and
-              guides. Storytelling, leadership through AI, executive presence,
-              and critical thinking for every career stage.
+              I help students, new grads, and early-career professionals say it so
+              people remember them.
             </p>
           </div>
 

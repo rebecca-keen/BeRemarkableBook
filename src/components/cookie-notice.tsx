@@ -41,7 +41,7 @@ export function CookieNotice() {
     >
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm leading-relaxed text-muted-foreground">
-          We use privacy-friendly analytics to understand what is useful. See our{" "}
+          This site uses privacy-friendly analytics to see what is useful. See the{" "}
           <Link
             href="/privacy"
             className="font-medium text-foreground underline-offset-4 hover:underline"

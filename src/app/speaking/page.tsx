@@ -1,6 +1,5 @@
 import { ArrowRight, Check } from "lucide-react";
 import type { Metadata } from "next";
-import Image from "next/image";
 
 import { ThreeWays } from "@/components/three-ways";
 import { Button } from "@/components/ui/button";
@@ -62,7 +61,7 @@ const outcomes = [
 
 const steps = [
   ["Tell me about your group", "Who they are, when you need it, and what is not working today."],
-  ["We talk", "We choose the format and shape it around your people."],
+  ["We talk", "Together we choose the format and shape it around your people."],
   ["You get a quote", "Pricing depends on the format, group size, and travel, so reach out and I will put it together."],
 ];
 
@@ -101,8 +100,8 @@ export default function SpeakingPage() {
   return (
     <>
       <section className="bg-hero text-hero-foreground">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:px-8 md:py-24 lg:grid-cols-[1.4fr_0.6fr]">
-          <div>
+        <div className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-24">
+          <div className="max-w-4xl">
             <p className="text-xs font-semibold tracking-[0.24em] text-accent uppercase">
               The Remarkable Presentation
             </p>
@@ -110,9 +109,9 @@ export default function SpeakingPage() {
               Teach your people to say it so the room remembers.
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-relaxed text-hero-foreground/72 md:text-xl">
-              Your people have great ideas. Rebecca Keen teaches them to find the
-              one that matters, tell it as a story, and stop hiding behind their
-              slides. More than 800 people have been through the program,
+              Your people have great ideas. I teach them to find the one that
+              matters, tell it as a story, and stop hiding behind their slides.
+              More than 800 people have been through my program,
               including more than 600 interns, new graduates, and early-career
               professionals.
             </p>
@@ -120,16 +119,6 @@ export default function SpeakingPage() {
             <p className="mt-4 text-sm text-hero-foreground/60">
               Or email {siteConfig.email}
             </p>
-          </div>
-          <div className="relative mx-auto size-56 overflow-hidden rounded-full border-2 border-accent/40 lg:size-64">
-            <Image
-              src={siteConfig.author.image}
-              alt={`Portrait of ${siteConfig.author.name}`}
-              fill
-              sizes="256px"
-              className="object-cover object-[center_20%]"
-              priority
-            />
           </div>
         </div>
       </section>

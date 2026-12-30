@@ -40,6 +40,16 @@ const readers = [
   "You are further along and ready to unlearn a few presentation habits.",
 ];
 
+const influences = [
+  ["John Pestka", "Remarkable Presenting, the program that started it"],
+  ["Nancy Duarte", "Resonate"],
+  ["Carmine Gallo", "Talk Like TED and The Presentation Secrets of Steve Jobs"],
+  ["Chip and Dan Heath", "Made to Stick"],
+  ["Garr Reynolds", "Presentation Zen"],
+  ["Seth Godin", "Purple Cow"],
+  ["Dr. Michelle Mazur", "Communication Rebel"],
+];
+
 export default function BookPage() {
   const onSale = siteConfig.book.buyUrl.length > 0;
 
@@ -146,6 +156,26 @@ export default function BookPage() {
             </ul>
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 pt-16 md:px-8 md:pt-24">
+        <h2 className="section-title">The people I learned from</h2>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
+          I credit every idea that is not mine, and I will tell you which book to
+          read next.
+        </p>
+        <dl className="mt-8 grid gap-x-12 sm:grid-cols-2">
+          {influences.map(([name, work]) => (
+            <div key={name} className="border-t border-border/80 py-4">
+              <dt className="font-medium text-foreground">{name}</dt>
+              <dd className="text-base text-muted-foreground">{work}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-6 text-sm text-muted-foreground">
+          These authors are credited as influences. They have not endorsed this
+          book.
+        </p>
       </section>
 
       <section className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-24">

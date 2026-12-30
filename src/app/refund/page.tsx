@@ -20,7 +20,7 @@ export default function RefundPage() {
       <div className="mt-10 space-y-8 text-base leading-relaxed text-muted-foreground">
         <section className="space-y-3">
           <p>
-            We want you to be genuinely happy with what you buy. Because our
+            I want you to be genuinely happy with what you buy. Because my
             workbooks are digital products delivered instantly, the following
             terms apply.
           </p>
@@ -28,13 +28,13 @@ export default function RefundPage() {
 
         <section className="space-y-3">
           <h2 className="font-heading text-xl text-foreground md:text-2xl">
-            Our promise
+            My promise
           </h2>
           <p>
-            If a workbook does not meet your expectations, email us within{" "}
+            If a workbook does not meet your expectations, email me within{" "}
             <strong className="text-foreground">14 days</strong> of your purchase
-            and we will make it right, including a full refund where
-            appropriate. We would rather have a satisfied reader than a
+            and I will make it right, including a full refund where
+            appropriate. I would rather have a satisfied reader than a
             reluctant sale.
           </p>
         </section>
@@ -52,7 +52,7 @@ export default function RefundPage() {
               {siteConfig.email}
             </a>{" "}
             with the email address you used at checkout and, if you can, a quick
-            note on what fell short. It helps us improve. Approved refunds are
+            note on what fell short. It helps me improve. Approved refunds are
             returned to your original payment method, typically within 5 to 10
             business days.
           </p>
@@ -63,7 +63,7 @@ export default function RefundPage() {
             Exceptions
           </h2>
           <p>
-            Because these are digital products, we may decline refund requests
+            Because these are digital products, I may decline refund requests
             made after 14 days or where there is evidence of copying,
             redistribution, or other misuse of the content.
           </p>
@@ -81,7 +81,7 @@ export default function RefundPage() {
             >
               {siteConfig.email}
             </a>{" "}
-            and we will help you choose.
+            and I will help you choose.
           </p>
         </section>
       </div>

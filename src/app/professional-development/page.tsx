@@ -106,7 +106,7 @@ export default function ProfessionalDevelopmentPage() {
         </div>
 
         <h2 className="mt-16 font-heading text-2xl text-foreground md:text-3xl">
-          The six capabilities we develop
+          Six capabilities to build
         </h2>
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {guides.map((guide) => (

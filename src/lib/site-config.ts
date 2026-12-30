@@ -8,7 +8,6 @@ export const siteConfig = {
   author: {
     name: "Rebecca Keen",
     initials: "RK",
-    image: "/rebecca-keen.jpg",
     linkedin: "https://www.linkedin.com/in/rebeccakeen/",
     substack: "https://beremarkablebook.substack.com",
     title:

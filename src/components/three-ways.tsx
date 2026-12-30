@@ -36,11 +36,11 @@ const ways: {
   {
     id: "speaking",
     eyebrow: "Bring it to your team",
-    title: "Learn it live with Rebecca",
+    title: "Learn it live with me",
     description:
-      "Book Rebecca to teach The Remarkable Presentation at your university, company, or event, as a talk, a workshop, or a full week.",
+      "Book me to teach The Remarkable Presentation at your university, company, or event, as a talk, a workshop, or a full week.",
     href: "/speaking",
-    cta: "Book Rebecca",
+    cta: "Book me",
   },
 ];
 

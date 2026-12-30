@@ -47,11 +47,11 @@ export default async function WorkbookBundleSuccessPage({
           accessGranted = true;
         } else {
           verificationMessage =
-            "We could not verify this purchase. Check your email for a receipt or try again.";
+            "This purchase could not be verified. Check your email for a receipt or try again.";
         }
       } catch {
         verificationMessage =
-          "We could not verify this checkout session. Contact support if you were charged.";
+          "This checkout session could not be verified. Contact support if you were charged.";
       }
     }
   } else if (!sessionId) {
@@ -83,7 +83,7 @@ export default async function WorkbookBundleSuccessPage({
           <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
             {accessGranted
               ? "All six workbooks are unlocked for 30 days on this device. Open any of them below, print them, or complete the exercises on screen."
-              : "We are confirming your payment before unlocking your workbooks."}
+              : "Your payment is being confirmed before unlocking your workbooks."}
           </p>
         </div>
       </section>

@@ -74,11 +74,11 @@ export default async function WorkbookSuccessPage({
           }
         } else {
           verificationMessage =
-            "We could not verify this purchase. Check your email for a receipt or try again.";
+            "This purchase could not be verified. Check your email for a receipt or try again.";
         }
       } catch {
         verificationMessage =
-          "We could not verify this checkout session. Contact support if you were charged.";
+          "This checkout session could not be verified. Contact support if you were charged.";
       }
     }
   } else if (!accessGranted && !sessionId) {
@@ -110,7 +110,7 @@ export default async function WorkbookSuccessPage({
           <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
             {accessGranted
               ? "Your full workbook is unlocked for 30 days on this device. You can print it or complete exercises on screen."
-              : "We are confirming your payment before unlocking the full workbook."}
+              : "Your payment is being confirmed before unlocking the full workbook."}
           </p>
         </div>
       </section>
