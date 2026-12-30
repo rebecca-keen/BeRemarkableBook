@@ -15,19 +15,19 @@ export const chapter1: BookChapter = {
     },
     {
       "type": "paragraph",
-      "text": "Picture two people interviewing for the same job."
+      "text": "Think about the last time somebody asked you to tell them about yourself. Maybe it was an interview. Maybe it was a career fair, or the first day of a class."
     },
     {
       "type": "paragraph",
-      "text": "The first one is ready for everything. She answers every question correctly and completely. The panel nods. They thank her. An hour later, they're looking at her résumé trying to remember which one she was."
+      "text": "You were ready. You answered every question, correctly and completely. They nodded. They thanked you. Now ask yourself: an hour later, what could any of them have repeated about you?"
     },
     {
       "type": "paragraph",
-      "text": "The second one is asked about a project that failed. She tells them what happened in about ninety seconds: the choice she faced, the call she made, and what she'd do differently now. Then she stops talking. One of the interviewers leans in and says, \"Tell me more about that.\""
+      "text": "The answer people remember usually isn't the most complete one. It's the most specific one: a choice you faced, the call you made, and what you'd do differently now. It's short, and then you stop talking. That's the answer that makes somebody lean in and say, \"Tell me more about that.\""
     },
     {
       "type": "paragraph",
-      "text": "The first person had the answers. The second person had their attention."
+      "text": "Having the answers gets you through the conversation. Having their attention gets you remembered."
     },
     {
       "type": "paragraph",

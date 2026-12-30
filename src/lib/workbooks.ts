@@ -122,7 +122,7 @@ export const workbooks: Workbook[] = [
       ],
       whatYouGet: [
         "Storytelling self-assessment across clarity, emotion, and relevance",
-        "CLEAR framework worksheet with a worked example",
+        "CLEAR framework worksheet for your own story",
         "Story audit of your five strongest professional moments",
         "Five fill-in story templates: interview, intro, meeting, pitch, feedback",
         "SUCCESs checklist for every story before you tell it",

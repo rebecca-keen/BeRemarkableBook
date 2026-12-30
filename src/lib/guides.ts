@@ -110,11 +110,11 @@ export const guides: Guide[] = [
       {
         type: "heading",
         level: 3,
-        text: "Example: A project update in a team meeting",
+        text: "Try it: A project update in a team meeting",
       },
       {
         type: "paragraph",
-        text: "Context: \"Last month our onboarding docs were confusing new hires.\" Line: \"People were asking the same three questions in Slack every week.\" Effort: \"I interviewed five new teammates, rewrote the top ten pages, and added a one-page start-here guide.\" Aftermath: \"Support tickets dropped by half in two weeks.\" Relevance: \"That is the same approach I would take here: find the friction, fix the first touchpoint, measure whether it worked.\"",
+        text: "Fill in the blanks with something that really happened to you. Context: \"Last month, ___ was not working.\" Line: \"It mattered because ___.\" Effort: \"I decided to ___, and then I ___.\" Aftermath: \"Now ___, and I know because ___.\" Relevance: \"That is the same approach I would take here.\"",
       },
       {
         type: "heading",
@@ -162,7 +162,7 @@ export const guides: Guide[] = [
       },
       {
         type: "paragraph",
-        text: "Open status updates with a one-sentence context and a one-sentence result before you explain the steps. \"We were losing signups after step two. We simplified the form and recovered eighteen percent in a week. Here is what we changed.\" That structure respects people's time and makes your contribution easy to repeat.",
+        text: "Open status updates with a one-sentence context and a one-sentence result before you explain the steps. \"The problem was ___. We tried ___, and the result was ___. Here is what we changed.\" That structure respects people's time and makes your contribution easy to repeat.",
       },
       {
         type: "heading",
@@ -171,7 +171,7 @@ export const guides: Guide[] = [
       },
       {
         type: "paragraph",
-        text: "Replace job titles with a short story when you meet someone new. Instead of \"I am an analyst,\" try \"I help teams turn messy data into decisions people actually use. Last month that meant rebuilding a report so our ops lead could spot delays before customers called.\" You give people something to remember and something to ask about.",
+        text: "Replace job titles with a short story when you meet someone new. Instead of \"I am an analyst,\" try \"I help ___ do ___. Last month that meant ___.\" You give people something to remember and something to ask about.",
       },
       {
         type: "heading",
@@ -304,7 +304,7 @@ export const guides: Guide[] = [
       },
       {
         type: "paragraph",
-        text: "Example: \"I reviewed the last three launch retros. Two delays came from missing sign-offs. I propose we add a forty-eight-hour approval window starting next sprint. Need a yes or no by Thursday.\"",
+        text: "Try this format: \"I looked at ___. The problem keeps coming from ___. I propose we ___. I need a yes or no by ___.\"",
       },
       {
         type: "heading",

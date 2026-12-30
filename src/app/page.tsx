@@ -117,7 +117,7 @@ export default function Home() {
 
           <div
             role="group"
-            aria-label="Two example answers to the same interview question"
+            aria-label="Two ways to answer the same interview question"
             className="grid gap-3 text-base leading-relaxed md:text-lg"
           >
             <p className="w-fit max-w-[88%] rounded-2xl rounded-bl-sm bg-hero-foreground/12 px-5 py-3.5">
@@ -133,11 +133,11 @@ export default function Home() {
             </div>
             <div className="max-w-[88%] justify-self-end">
               <p className="rounded-2xl rounded-br-sm bg-background px-5 py-3.5 text-foreground">
-                Our food pantry kept running out by Wednesday. I tracked what
-                went first and changed how we split it. We made it to Friday.
+                Here&apos;s a problem I ran into. Here&apos;s what I did about
+                it. And here&apos;s what changed.
               </p>
               <p className="mt-2 text-right text-sm text-hero-foreground/70">
-                Remembered. Same person, example answers.
+                Remembered. Now fill in your own story.
               </p>
             </div>
           </div>
