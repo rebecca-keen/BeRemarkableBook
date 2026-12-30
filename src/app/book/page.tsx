@@ -35,7 +35,7 @@ const chapters = [
 
 const readers = [
   "You are in college, and \"tell me about yourself\" makes your mind go blank.",
-  "You want your first job, and your resume looks a lot like everyone else's.",
+  "You want your first full-time job, and your resume looks a lot like everyone else's.",
   "You are an intern or a new hire who wants to be taken seriously before you have the title.",
   "You are further along and ready to unlearn a few presentation habits.",
 ];
