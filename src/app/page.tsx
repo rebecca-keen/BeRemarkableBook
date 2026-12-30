@@ -90,8 +90,8 @@ export default function Home() {
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-hero-foreground/80 md:text-xl">
               Your first interview. Your first presentation. Your first full-time
-              job out of university or trade school. I&apos;m Rebecca Keen, and
-              I teach the skills nobody taught you in class.
+              job out of university or trade school. I teach the skills nobody
+              taught you in class.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Button
