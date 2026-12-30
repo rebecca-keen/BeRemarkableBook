@@ -89,9 +89,9 @@ export default function Home() {
               <span className="text-accent">remember you.</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-hero-foreground/80 md:text-xl">
-              Your first interview. Your first presentation. Your first real job.
-              I&apos;m Rebecca Keen, and I teach students and new grads the
-              skills nobody taught them in class.
+              Your first interview. Your first presentation. Your first full-time
+              job out of university or trade school. I&apos;m Rebecca Keen, and
+              I teach the skills nobody taught you in class.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Button
