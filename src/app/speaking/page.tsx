@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 const formats = [
   {
     title: "A talk",
-    text: "For conferences, campus events, and team meetings. One bright idea, told well, with something people can use the same day.",
+    text: "For conferences, campus events, and team meetings. One clear idea, told well, with something people can use the same day.",
   },
   {
     title: "A workshop",

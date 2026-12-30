@@ -20,7 +20,7 @@ const ways: {
     eyebrow: "Read it",
     title: "The book",
     description:
-      "The whole method, from finding your one bright idea to ending strong. Learn how to be the person they are still talking about after you leave.",
+      "The whole method, from finding your anchor to ending strong. Learn how to be the person they are still talking about after you leave.",
     href: "/book",
     cta: bookOnSale ? "Buy the book" : "See the book",
   },

@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
 
 const description =
-  "Be Remarkable by Rebecca Keen: how to find your one bright idea, tell a story people remember, and stop burying great ideas in PowerPoint.";
+  "Be Remarkable by Rebecca Keen: how to find your anchor, tell a story people remember, and stop burying great ideas in PowerPoint.";
 
 export const metadata: Metadata = {
   title: "The Book",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 const chapters = [
-  ["One Bright Idea", "Find the one thing you want people to remember."],
+  ["Anchor Your Story", "Find the one idea that holds your whole story in place."],
   ["Theming", "Give that idea a thread people can follow."],
   ["Storytelling", "Make them feel it, not just understand it."],
   ["Story Cataloging", "Always have the right story ready."],
@@ -77,9 +77,9 @@ export default function BookPage() {
             You have great things to say. Stop burying them in PowerPoint.
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed text-hero-foreground/72 md:text-xl">
-            Be Remarkable shows you how to find your one bright idea, wrap it in
-            a story, and be the person they are still talking about after you
-            leave the room.
+            Be Remarkable shows you how to find your anchor, the one idea that
+            holds your whole story in place, and be the person they are still
+            talking about after you leave the room.
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             {primaryButton}

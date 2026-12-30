@@ -231,7 +231,7 @@ export const chapter1: BookChapter = {
     },
     {
       "type": "paragraph",
-      "text": "So what should people remember about you? Let's go find your one bright idea."
+      "text": "So what should people remember about you? Let's go find your anchor: the one idea that holds your whole story in place."
     },
     {
       "type": "heading",
