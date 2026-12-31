@@ -2,9 +2,9 @@ export const siteConfig = {
   name: "Be Remarkable",
   url: "https://beremarkablebook.com",
   email: "hello@beremarkablebook.com",
-  title: "Be Remarkable | Professional Development for the AI Age",
+  title: "Be Remarkable | Say It So They Remember You",
   description:
-    "Professional development for the AI age: build the storytelling, leadership, executive presence, and critical thinking skills AI can't replace. The book, workshops, and guides for standing out with substance at every career stage.",
+    "Storytelling and presentation skills for students, new grads, and anyone who wants to be remembered at work. Free guides, workbooks, and a 5-day program.",
   author: {
     name: "Rebecca Keen",
     initials: "RK",
@@ -39,7 +39,7 @@ export const siteConfig = {
     "career coaching",
   ],
   ogImageAlt:
-    "Be Remarkable: professional development for standing out with substance in the AI age",
+    "Be Remarkable: say it so they remember you",
   latestPost: {
     title: "The skills AI can't fake",
     url: "https://beremarkablebook.substack.com/p/the-skills-ai-cant-fake",

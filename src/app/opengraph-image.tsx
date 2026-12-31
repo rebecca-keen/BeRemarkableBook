@@ -43,7 +43,7 @@ export default function OpenGraphImage() {
               maxWidth: "920px",
             }}
           >
-            Stand out with substance in the age of AI
+            Say it so they remember you.
           </div>
           <div
             style={{
@@ -53,8 +53,8 @@ export default function OpenGraphImage() {
               opacity: 0.88,
             }}
           >
-            Professional development for every stage: storytelling, leadership
-            through AI, executive presence, and more
+            Storytelling and presentation skills for students, new grads, and
+            anyone who wants to be remembered at work
           </div>
         </div>
         <div

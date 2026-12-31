@@ -12,7 +12,7 @@ const faqItems: FaqItem[] = [
   {
     question: "Who is Be Remarkable for?",
     answer:
-      "Students, new grads, interns, and anyone early in a career who wants to be remembered in interviews, meetings, and presentations. The skills work at any stage, so managers and directors use them too.",
+      "I built it for students, interns, new grads, and anyone early in a career. But nobody ages out of this. I have taught the same skills to consultants, managers, and directors, and you are welcome here at any stage.",
   },
   {
     question: "I'm quiet. Can this work for me?",
@@ -92,6 +92,10 @@ export default function Home() {
               Your first interview. Your first presentation. Your first full-time
               job out of university or trade school. I teach the skills nobody
               taught you in class.
+            </p>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-hero-foreground/80 md:text-lg">
+              Years into your career and still waiting for someone to show you?
+              You&apos;re in the right place, too.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Button
@@ -215,8 +219,9 @@ export default function Home() {
               talent. Nobody had ever shown them how.
             </p>
             <p className="font-medium text-foreground">
-              So that&apos;s what I do. I show you how, before your first
-              interview instead of ten years after it.
+              So that&apos;s what I do. I show you how. I&apos;d love to reach
+              you before your first interview, but it&apos;s never too late to
+              learn this.
             </p>
           </div>
           <Button
@@ -249,7 +254,9 @@ export default function Home() {
               600+
             </dt>
             <dd className="mt-2 text-base text-muted-foreground">
-              of them were interns, new grads, and early-career professionals
+              of them were interns, new grads, and early-career professionals.
+              The rest were consultants, managers, directors, and account
+              teams.
             </dd>
           </div>
         </dl>
