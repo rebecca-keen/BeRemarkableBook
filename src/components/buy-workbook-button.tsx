@@ -75,6 +75,14 @@ export function BuyWorkbookButton({
           </>
         )}
       </Button>
+      {checkoutConfigured ? (
+        <p className="text-xs opacity-75">
+          All sales are final.{" "}
+          <Link href="/refund" className="underline underline-offset-2">
+            Refund policy
+          </Link>
+        </p>
+      ) : null}
       {!checkoutConfigured ? (
         <div className="space-y-2">
           <p className="text-sm leading-relaxed text-muted-foreground">

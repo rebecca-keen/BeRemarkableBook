@@ -80,7 +80,7 @@ export default function TermsPage() {
             Refunds
           </h2>
           <p>
-            Our refund terms for digital products are described in our{" "}
+            All sales of digital workbooks are final. See the{" "}
             <Link
               href="/refund"
               className="font-medium text-foreground underline-offset-4 hover:underline"

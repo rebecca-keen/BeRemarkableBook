@@ -9,16 +9,16 @@ import { workbooks } from "@/lib/workbooks";
 const lastUpdated = {
   home: "2026-12-30",
   guides: "2026-12-27",
-  workbooks: "2026-12-30",
+  workbooks: "2026-12-31",
   professionalDevelopment: "2026-09-06",
   professionalDevelopmentForNewGrads: "2026-09-06",
-  organizations: "2026-08-18",
+  organizations: "2026-12-31",
   book: "2026-12-30",
-  speaking: "2026-12-30",
+  speaking: "2026-12-31",
   bookChapter1: "2026-12-27",
   privacy: "2026-08-22",
-  terms: "2026-08-24",
-  refund: "2026-08-22",
+  terms: "2026-12-31",
+  refund: "2026-12-31",
 } as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

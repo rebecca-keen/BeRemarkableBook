@@ -111,7 +111,7 @@ export const workbooks: Workbook[] = [
       "Turn experiences into stories people remember. CLEAR framework worksheets, five story templates, a SUCCESs audit, and a seven-day practice plan for interviews, meetings, and introductions.",
     capability: "Storytelling",
     priceUsd: 39,
-    pageCount: 22,
+    pageCount: 20,
     exerciseCount: 8,
     relatedGuideSlug: "storytelling-that-gets-you-remembered",
     intro: {
@@ -336,20 +336,20 @@ export const workbooks: Workbook[] = [
     slug: "leadership-workbook",
     title: "Leadership Workbook",
     description:
-      "Lead before you have the title. Kouzes and Posner self-assessment, Multipliers audit, influence mapping, stakeholder worksheet, and a 30-day lead-without-title plan.",
+      "Lead before you have the title. A five-move leadership self-assessment, Multipliers audit, influence mapping, stakeholder worksheet, and a 30-day lead-without-title plan.",
     capability: "Leadership",
     priceUsd: 39,
-    pageCount: 24,
+    pageCount: 17,
     exerciseCount: 7,
     relatedGuideSlug: "lead-before-you-have-the-title",
     intro: {
       paragraphs: [
-        "Leadership is a set of behaviors, not a job description. Kouzes and Posner studied thousands of leaders and found five practices common to those who deliver extraordinary results. Liz Wiseman found that Multipliers get two times the capability from the same team compared to Diminishers.",
+        "You do not need a title to lead. You need a few everyday moves that make work easier for the people around you: make work visible, own the handoff, offer an option when you disagree, protect the group's time, and follow through in public. Liz Wiseman found that Multipliers get two times the capability from the same team compared to Diminishers.",
         "This workbook helps you assess where you are today, map who you influence, and build a 30-day plan to lead without waiting for permission.",
         "Block 60 to 90 minutes for the core exercises. Revisit the stakeholder worksheet weekly.",
       ],
       whatYouGet: [
-        "Leadership self-assessment based on the Five Practices of Exemplary Leadership",
+        "Leadership self-assessment built on five moves anyone can make without a title",
         "Multipliers vs Diminishers audit with Accidental Diminisher triggers",
         "Influence mapping exercise for your current role",
         "Stakeholder worksheet with conversation prompts",
@@ -358,35 +358,40 @@ export const workbooks: Workbook[] = [
       ],
     },
     selfAssessment: {
-      title: "Five Practices self-assessment",
+      title: "Five moves self-assessment",
       instructions:
-        "Inspired by the Leadership Practices Inventory (LPI) research by Kouzes and Posner. Rate how often you engage in each behavior from 1 (almost never) to 5 (very frequently).",
+        "Think about the last month, at work, in class, or in a group you belong to. Rate how often each statement was true from 1 (almost never) to 5 (almost always). Go with what you did, not what you meant to do.",
       items: [
-        { id: "lp-1", statement: "I set an example by aligning my actions with shared values.", category: "Model the Way" },
-        { id: "lp-2", statement: "I find ways to celebrate small wins and recognize contributions.", category: "Model the Way" },
-        { id: "lp-3", statement: "I describe a compelling image of what our group can achieve.", category: "Inspire a Shared Vision" },
-        { id: "lp-4", statement: "I appeal to others to share an exciting dream of the future.", category: "Inspire a Shared Vision" },
-        { id: "lp-5", statement: "I search outside the formal organization for new ideas.", category: "Challenge the Process" },
-        { id: "lp-6", statement: "I treat mistakes as opportunities for learning.", category: "Challenge the Process" },
-        { id: "lp-7", statement: "I develop cooperative relationships with people I work with.", category: "Enable Others to Act" },
-        { id: "lp-8", statement: "I give people freedom and choice in how they do their work.", category: "Enable Others to Act" },
-        { id: "lp-9", statement: "I praise people for a job well done.", category: "Encourage the Heart" },
-        { id: "lp-10", statement: "I actively listen to diverse points of view.", category: "Encourage the Heart" },
+        { id: "lm-1", statement: "When I finish something, I tell people what it means for them, not just that it is done.", category: "Make Work Visible" },
+        { id: "lm-2", statement: "My updates say what decision is needed and who needs to make it.", category: "Make Work Visible" },
+        { id: "lm-3", statement: "If something is stuck, I say so before anyone has to ask.", category: "Make Work Visible" },
+        { id: "lm-4", statement: "Before I pass work along, I check that the next person has what they need to start.", category: "Own the Handoff" },
+        { id: "lm-5", statement: "I know who is doing the next step, and by when.", category: "Own the Handoff" },
+        { id: "lm-6", statement: "I check back after a handoff to see if anything got lost.", category: "Own the Handoff" },
+        { id: "lm-7", statement: "When I disagree, I say why and suggest something else to try.", category: "Offer an Option" },
+        { id: "lm-8", statement: "I bring at least one idea along with a problem.", category: "Offer an Option" },
+        { id: "lm-9", statement: "I can say \"I see it differently\" to someone more senior and stay respectful.", category: "Offer an Option" },
+        { id: "lm-10", statement: "If I call a meeting, people know what we need to decide before they walk in.", category: "Protect the Group's Time" },
+        { id: "lm-11", statement: "I help bring a conversation back when it wanders off the point.", category: "Protect the Group's Time" },
+        { id: "lm-12", statement: "Meetings I run end with names and dates.", category: "Protect the Group's Time" },
+        { id: "lm-13", statement: "I do what I said I would do, or I say early that I can't.", category: "Follow Through in Public" },
+        { id: "lm-14", statement: "When something is finished, I close the loop with everyone who was waiting on it.", category: "Follow Through in Public" },
+        { id: "lm-15", statement: "I give people credit by name when their work made mine possible.", category: "Follow Through in Public" },
       ],
       scoringGuide:
-        "Average your scores within each practice. Your lowest practice is your starting point for the 30-day plan. Kouzes and Posner's research shows leadership is learnable: increasing the frequency of these behaviors makes you more effective.",
+        "Add up your three scores for each move. 12 to 15: this is a strength, so use it to help someone else. 8 to 11: you do this some of the time, so pick one statement to work on. 3 to 7: start here in your 30-day plan. This is a tool for reflection, not a scientific test. Take it again on day 30 and look for what changed.",
     },
     frameworks: [
       {
-        title: "Five Practices of Exemplary Leadership (Kouzes & Posner)",
+        title: "Five moves to lead before you have the title",
         description:
-          "From The Leadership Challenge. Leadership is measurable, learnable, and teachable.",
+          "Small things anyone can do this week, with or without authority.",
         items: [
-          "Model the Way: Clarify values and set the example.",
-          "Inspire a Shared Vision: Envision the future and enlist others.",
-          "Challenge the Process: Search for opportunities and experiment.",
-          "Enable Others to Act: Foster collaboration and strengthen others.",
-          "Encourage the Heart: Recognize contributions and celebrate wins.",
+          "Make Work Visible: Tell people what it means and what decision is needed.",
+          "Own the Handoff: Do not drop it when your part is done.",
+          "Offer an Option: Disagree with respect, and bring something to try instead.",
+          "Protect the Group's Time: Name the decision, then end with names and dates.",
+          "Follow Through in Public: Do what you said, close the loop, and share the credit.",
         ],
       },
       {
@@ -464,9 +469,9 @@ export const workbooks: Workbook[] = [
         id: "lead-without-title",
         title: "Lead without title: 30-day commitment",
         instructions:
-          "Pick one practice from your lowest-scoring Five Practice area. Commit to three specific behaviors for 30 days.",
+          "Pick the move where you scored lowest. Commit to three specific behaviors for 30 days.",
         fields: [
-          line("lwt-practice", "Lowest-scoring practice to focus on"),
+          line("lwt-practice", "The move I scored lowest on"),
           line("lwt-behavior-1", "Behavior 1 I will do weekly"),
           line("lwt-behavior-2", "Behavior 2 I will do weekly"),
           line("lwt-behavior-3", "Behavior 3 I will do weekly"),
@@ -475,18 +480,18 @@ export const workbooks: Workbook[] = [
       },
       {
         id: "vision-draft",
-        title: "Shared vision draft",
+        title: "Where are we headed? One-paragraph draft",
         instructions:
-          "Inspire a Shared Vision does not require a company strategy deck. Draft a one-paragraph vision for your team, project, or working group.",
+          "People help more when they know where the work is going. In one paragraph, describe what will be better when your team, project, or class group gets this right. Use words you would say out loud.",
         fields: [
-          line("vis-audience", "Who is this vision for?"),
-          long("vis-draft", "Vision paragraph (what we can achieve together)"),
-          line("vis-enlist", "One person you will share this with this week"),
+          line("vis-audience", "Who needs to hear this?"),
+          long("vis-draft", "What will be better, and for whom?"),
+          line("vis-enlist", "One person I will share this with this week"),
         ],
       },
       {
         id: "enable-others",
-        title: "Enable Others to Act: delegation worksheet",
+        title: "Hand it off well: delegation worksheet",
         instructions:
           "Identify one task you should hand off. Define the outcome, not the steps.",
         fields: [
@@ -498,9 +503,9 @@ export const workbooks: Workbook[] = [
       },
       {
         id: "recognition-plan",
-        title: "Encourage the Heart: recognition plan",
+        title: "Give credit out loud: recognition plan",
         instructions:
-          "Kouzes and Posner found that recognizing contributions is one of the most overlooked leadership practices.",
+          "Be specific. Say what the person did and what it made possible, so they know exactly what to do again.",
         fields: [
           line("rec-who", "Three people whose work I will recognize this week"),
           line("rec-how", "How I will recognize them (specific, public or private)"),
@@ -524,17 +529,15 @@ export const workbooks: Workbook[] = [
       title: "30-day lead without title plan",
       duration: "30 days · weekly themes",
       instructions:
-        "Four weeks, four practices. Adjust based on your self-assessment scores. Ask one colleague for feedback at the end of each week.",
+        "Four weeks, one focus each week. Adjust the order based on your self-assessment scores. Ask one colleague for feedback at the end of each week.",
       days: [
-        { day: "Week 1", focus: "Model the Way", tasks: ["Align one daily action with a value you want to model", "Share why you made one decision transparently", "Complete the stakeholder worksheet for your top three"] },
-        { day: "Week 2", focus: "Enable Others to Act", tasks: ["Complete the delegation worksheet", "Hand off one task without rescuing", "Ask for input before sharing your opinion in two meetings"] },
-        { day: "Week 3", focus: "Challenge the Process", tasks: ["Propose one small experiment to improve how work gets done", "Treat one setback as a learning conversation", "Run your Multiplier experiment daily"] },
-        { day: "Week 4", focus: "Inspire and Encourage", tasks: ["Share your vision draft with two people", "Execute your recognition plan three times", "Complete the weekly review and ask for feedback"] },
+        { day: "Week 1", focus: "Make work visible", tasks: ["Send one update that names the decision you need", "Say out loud when something is stuck, before anyone asks", "Complete the stakeholder worksheet for your top three"] },
+        { day: "Week 2", focus: "Own the handoff", tasks: ["Complete the delegation worksheet", "Hand off one task, then check back once without taking it over", "Ask for input before sharing your opinion in two meetings"] },
+        { day: "Week 3", focus: "Offer an option and protect time", tasks: ["Bring one idea to try along with a problem", "End one meeting with names and dates", "Run your Multiplier experiment daily"] },
+        { day: "Week 4", focus: "Follow through in public", tasks: ["Share your one-paragraph draft with two people", "Give three people specific credit", "Take the self-assessment again and compare your scores"] },
       ],
     },
     sources: [
-      { citation: "James M. Kouzes and Barry Z. Posner, The Leadership Challenge, 6th ed. (Wiley, 2017)" },
-      { citation: "James M. Kouzes and Barry Z. Posner, Leadership Practices Inventory (LPI) research, leadershipchallenge.com" },
       { citation: "Liz Wiseman, Multipliers: How the Best Leaders Make Everyone Smarter (HarperBusiness, 2010)" },
       { citation: "Liz Wiseman, Accidental Diminisher research, The Wiseman Group" },
     ],
@@ -546,7 +549,7 @@ export const workbooks: Workbook[] = [
       "Project calm confidence under pressure. Gravitas, communication, and appearance scorecard, presence audit, high-stakes prep worksheet, voice and body language checklist, and a 14-day plan.",
     capability: "Executive Presence",
     priceUsd: 39,
-    pageCount: 23,
+    pageCount: 17,
     exerciseCount: 6,
     relatedGuideSlug: "calm-confidence-under-pressure",
     intro: {
@@ -756,7 +759,7 @@ export const workbooks: Workbook[] = [
       "Lead with AI, not behind it. AI literacy self-assessment, co-intelligence principles, human edge audit, workflow templates, and a team AI policy draft.",
     capability: "Leadership through AI",
     priceUsd: 39,
-    pageCount: 21,
+    pageCount: 17,
     exerciseCount: 6,
     relatedGuideSlug: "lead-with-ai-not-behind-it",
     intro: {
@@ -936,7 +939,7 @@ export const workbooks: Workbook[] = [
       "Think one layer deeper than the first answer. VERIFY framework practice, bias spotting exercises, decision journal, second opinion worksheet, and Paul and Elder intellectual standards rubric.",
     capability: "Critical Thinking",
     priceUsd: 39,
-    pageCount: 22,
+    pageCount: 20,
     exerciseCount: 7,
     relatedGuideSlug: "critical-thinking-beyond-the-first-answer",
     intro: {
@@ -1164,7 +1167,7 @@ export const workbooks: Workbook[] = [
       "Your first ninety days as a leader. Watkins transition map, STARS situation diagnosis, early wins planner, stakeholder conversation scripts, and 30-60-90 day plan template.",
     capability: "Emerging Leaders",
     priceUsd: 39,
-    pageCount: 25,
+    pageCount: 15,
     exerciseCount: 7,
     relatedGuideSlug: "emerging-leaders-first-ninety-days",
     intro: {
