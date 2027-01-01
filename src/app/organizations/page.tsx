@@ -81,7 +81,7 @@ export default function OrganizationsPage() {
           More than 600 people have been through my program, including more than
           400 interns and university hires. They work in sales, customer
           success, delivery consulting, and engineering. I&apos;ve taught it across North and South America,
-          Europe, India, and Asia Pacific.
+          Europe, and India.
         </p>
         <dl className="mt-10 grid gap-8 md:grid-cols-3">
           {groups.map((group) => (

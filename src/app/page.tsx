@@ -251,7 +251,7 @@ export default function Home() {
             </dt>
             <dd className="mt-2 text-base text-muted-foreground">
               people have been through my program. I&apos;ve taught it across
-              North and South America, Europe, India, and Asia Pacific.
+              North and South America, Europe, and India.
             </dd>
           </div>
           <div>

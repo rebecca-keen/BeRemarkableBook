@@ -66,7 +66,7 @@ export default function SpeakingPage() {
               matters, tell it as a story, and stop hiding behind their slides.
               More than 600 people have been through my program,
               including more than 400 interns and university hires. I&apos;ve taught it across North and South
-              America, Europe, India, and Asia Pacific.
+              America, Europe, and India.
             </p>
             <div className="mt-10"><AskAboutDates /></div>
             <p className="mt-4 text-sm text-hero-foreground/60">
