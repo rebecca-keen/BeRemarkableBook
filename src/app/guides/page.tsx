@@ -32,7 +32,7 @@ export default function GuidesPage() {
             Practical guides for standing out with substance.
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Free resources on the human skills AI cannot replace:
+            Open to everyone. Guides on the human skills AI cannot replace:
             storytelling, leadership, executive presence, leadership through AI,
             critical thinking, and emerging leaders.
           </p>

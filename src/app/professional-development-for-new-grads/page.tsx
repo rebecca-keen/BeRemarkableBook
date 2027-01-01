@@ -39,7 +39,7 @@ const faqItems = [
     question:
       "How can new grads develop professional skills without company training?",
     answer:
-      "Develop yourself on purpose. Pick one skill, storytelling, speaking up, or presence, and practice it deliberately in real conversations. Be Remarkable's free guides, free first chapter, and workbooks give early-career professionals a structured way to build these skills on their own.",
+      "Develop yourself on purpose. Pick one skill, storytelling, speaking up, or presence, and practice it deliberately in real conversations. Be Remarkable's guides, free first chapter, and workbooks give early-career professionals a structured way to build these skills on their own.",
   },
 ];
 
@@ -80,12 +80,12 @@ export default function NewGradProfessionalDevelopmentPage() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild size="lg" className="rounded-md">
               <Link href="/guides">
-                Start with the free guides
+                Start with the guides
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="rounded-md">
-              <Link href="/book/chapter-1">Read Chapter 1 free</Link>
+              <Link href="/book/chapter-1">Read Chapter 1</Link>
             </Button>
           </div>
         </div>

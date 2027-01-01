@@ -153,7 +153,7 @@ export default async function WorkbookPage({ params }: WorkbookPageProps) {
               </h2>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
                 One-time purchase. Full printable access with every exercise and
-                worksheet. Read the free guide first, then apply it with the
+                worksheet. Read the guide first, then apply it with the
                 workbook.
               </p>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-start">
@@ -164,7 +164,7 @@ export default async function WorkbookPage({ params }: WorkbookPageProps) {
                 />
                 <Button asChild variant="outline" size="lg" className="rounded-md">
                   <Link href={`/guides/${workbook.relatedGuideSlug}`}>
-                    Read the free guide
+                    Read the guide
                   </Link>
                 </Button>
               </div>
@@ -186,7 +186,7 @@ export default async function WorkbookPage({ params }: WorkbookPageProps) {
             href="/guides"
             className="font-medium text-foreground underline-offset-4 hover:underline"
           >
-            Free guides
+            Guides
           </Link>
         </div>
       </div>

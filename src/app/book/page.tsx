@@ -89,7 +89,7 @@ export default function BookPage() {
               size="lg"
               className="h-12 rounded-md border-hero-foreground/20 bg-transparent px-7 text-base text-hero-foreground hover:bg-hero-foreground/8 hover:text-hero-foreground"
             >
-              <a href="/book/chapter-1">Read a free chapter</a>
+              <a href="/book/chapter-1">Read the first chapter</a>
             </Button>
           </div>
         </div>

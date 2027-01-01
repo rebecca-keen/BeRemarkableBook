@@ -25,13 +25,13 @@ type LinkItem = {
 const links: LinkItem[] = [
   {
     href: "/book/chapter-1",
-    label: "Read Chapter 1 free",
+    label: "Read Chapter 1",
     sub: "The first chapter of Be Remarkable",
     primary: true,
   },
   {
     href: "/guides",
-    label: "Free guides",
+    label: "Guides",
     sub: "Storytelling, presence, leadership, and more",
   },
   {

@@ -116,7 +116,7 @@ export const workbooks: Workbook[] = [
     relatedGuideSlug: "storytelling-that-gets-you-remembered",
     intro: {
       paragraphs: [
-        "Free guides teach the concepts. This workbook helps you apply them. You will audit your current stories, build five ready-to-use templates, and practice for a full week until storytelling feels natural, not rehearsed.",
+        "The guides teach the concepts. This workbook helps you apply them. You will audit your current stories, build five ready-to-use templates, and practice for a full week until storytelling feels natural, not rehearsed.",
         "Research from Chip and Dan Heath shows that 63 percent of people remember stories from a talk, while only 5 percent remember a statistic. Nancy Duarte adds that your listener is the hero, not you. This workbook puts both insights into daily practice.",
         "Print this workbook or fill it in on screen. Block 45 to 60 minutes for the initial exercises, then 15 minutes per day for the action plan.",
       ],

@@ -37,7 +37,7 @@ const faqItems = [
   {
     question: "How do you develop professionally without company training?",
     answer:
-      "Most companies now offer less training and mentorship than they used to, so professional development has to be self-directed. Pick one skill, practice it deliberately in real conversations, and reflect on what worked. Be Remarkable's free guides and workbooks give you a structured way to do this on your own.",
+      "Most companies now offer less training and mentorship than they used to, so professional development has to be self-directed. Pick one skill, practice it deliberately in real conversations, and reflect on what worked. Be Remarkable's guides and workbooks give you a structured way to do this on your own.",
   },
 ];
 
@@ -78,12 +78,12 @@ export default function ProfessionalDevelopmentPage() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild size="lg" className="rounded-md">
               <Link href="/guides">
-                Start with the free guides
+                Start with the guides
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="rounded-md">
-              <Link href="/book/chapter-1">Read Chapter 1 free</Link>
+              <Link href="/book/chapter-1">Read Chapter 1</Link>
             </Button>
           </div>
         </div>

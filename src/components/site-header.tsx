@@ -11,7 +11,7 @@ const navLinks = [
   { href: "/book", label: "The book" },
   { href: "/workbooks", label: "Workbooks" },
   { href: "/speaking", label: "Speaking" },
-  { href: "/guides", label: "Free guides" },
+  { href: "/guides", label: "Guides" },
   { href: "/organizations", label: "For teams" },
   { href: "/#about", label: "About" },
 ];

@@ -22,7 +22,7 @@ const faqItems: FaqItem[] = [
   {
     question: "Where should I start?",
     answer:
-      "Read the free chapter, then the free storytelling guide. If you have an interview coming up, the Storytelling Workbook gives you exercises to prepare your own stories.",
+      "Read the first chapter, then the storytelling guide. If you have an interview coming up, the Storytelling Workbook gives you exercises to prepare your own stories.",
   },
   {
     question: "What if everyone else's slides are packed with details?",
@@ -109,7 +109,7 @@ export default function Home() {
                 className="h-12 rounded-md bg-accent px-7 text-base font-semibold text-accent-foreground hover:bg-accent/90"
               >
                 <a href="/book/chapter-1">
-                  Read a free chapter
+                  Read the first chapter
                   <ArrowRight className="size-4" aria-hidden="true" />
                 </a>
               </Button>
@@ -165,10 +165,9 @@ export default function Home() {
         className="border-y border-border/70 bg-secondary/35"
       >
         <div className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-24">
-          <h2 className="section-title">Start with a free guide</h2>
+          <h2 className="section-title">Six skills worth building</h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Six skills AI can&apos;t fake for you. Pick the one you need this
-            week.
+            AI can&apos;t do these for you. Pick the one you need this week.
           </p>
           <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
             {skills.map((skill) => (
@@ -187,7 +186,7 @@ export default function Home() {
                     href={`/guides/${skill.guide}`}
                     className="font-medium text-foreground underline underline-offset-4 hover:text-accent"
                   >
-                    Free guide
+                    Read the guide
                   </a>
                   <a
                     href={`/workbooks/${skill.workbook}`}

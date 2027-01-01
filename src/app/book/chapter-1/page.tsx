@@ -8,7 +8,7 @@ import { countChapterWords, getBookChapterBySlug } from "@/lib/book";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Chapter 1 (free)",
+  title: "Chapter 1",
   description:
     "Read Chapter 1 of Be Remarkable, free. A guide to developing the human skills AI cannot replace.",
   alternates: {
@@ -36,7 +36,7 @@ export default function BookChapter1Page() {
             <ArrowLeft className="size-4" aria-hidden="true" />
             Workbooks
           </Link>
-          <p className="section-label mt-8">Be Remarkable · Free chapter</p>
+          <p className="section-label mt-8">Be Remarkable · First chapter</p>
           <h1 className="section-title mt-4">
             Chapter {chapter.number}: {chapter.title}
           </h1>
@@ -44,11 +44,11 @@ export default function BookChapter1Page() {
             {chapter.subtitle}
           </p>
           <p className="mt-5 text-sm text-muted-foreground">
-            ~{wordCount.toLocaleString()} words · Free download
+            ~{wordCount.toLocaleString()} words · PDF download
           </p>
           <div className="mt-8 rounded-lg border border-border/80 bg-card p-7 shadow-sm">
             <p className="text-base leading-relaxed text-muted-foreground">
-              The first chapter of Be Remarkable is yours to read, free.
+              The first chapter of Be Remarkable is yours to read.
               Download the PDF and keep a copy.
             </p>
             <Button asChild size="lg" className="mt-6 w-full rounded-md sm:w-auto">

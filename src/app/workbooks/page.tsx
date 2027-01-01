@@ -97,7 +97,7 @@ export default async function WorkbooksPage({ searchParams }: WorkbooksPageProps
             Apply what the guides teach.
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Free guides explain the concepts. Workbooks help you apply them with
+            The guides explain the concepts. Workbooks help you apply them with
             self-assessments, exercises, worksheets, and action plans. Each
             workbook is a one-time purchase with full printable access after
             checkout. One workbook per capability, built from research by leaders
@@ -135,13 +135,13 @@ export default async function WorkbooksPage({ searchParams }: WorkbooksPageProps
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild className="rounded-md">
               <Link href="/book/chapter-1">
-                Read Chapter 1 free
+                Read Chapter 1
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </Button>
             <Button asChild variant="outline" className="rounded-md">
               <Link href="/guides">
-                Read the free guides
+                Read the guides
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </Button>
@@ -298,7 +298,7 @@ export default async function WorkbooksPage({ searchParams }: WorkbooksPageProps
         <div className="mx-auto max-w-3xl px-6 py-16 text-center md:px-8 md:py-20">
           <p className="section-label">Guides vs workbooks</p>
           <h2 className="section-title mt-5">
-            Read free. Practice with purpose.
+            Read the guide. Then practice it.
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
             Guides teach the frameworks. Workbooks give you the worksheets,
@@ -307,7 +307,7 @@ export default async function WorkbooksPage({ searchParams }: WorkbooksPageProps
           </p>
           <Button asChild size="lg" className="mt-8 rounded-md">
             <Link href="/guides">
-              Start with the free guides
+              Start with the guides
               <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </Button>
