@@ -15,7 +15,7 @@ type BundleSuccessPageProps = {
 };
 
 export const metadata: Metadata = {
-  title: "Purchase complete · Workbook bundle",
+  title: "Purchase complete · The complete set",
   robots: { index: false, follow: false },
 };
 
@@ -79,7 +79,7 @@ export default async function WorkbookBundleSuccessPage({
           <p className="section-label mt-8">
             {accessGranted ? "Purchase complete" : "Verifying purchase"}
           </p>
-          <h1 className="section-title mt-4">The complete workbook bundle</h1>
+          <h1 className="section-title mt-4">The complete workbook set</h1>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
             {accessGranted
               ? "All six workbooks are unlocked for 30 days on this device. Open any of them below, print them, or complete the exercises on screen."

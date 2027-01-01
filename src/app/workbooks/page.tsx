@@ -160,30 +160,23 @@ export default async function WorkbooksPage({ searchParams }: WorkbooksPageProps
           <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div className="max-w-xl">
               <p className="text-xs font-semibold tracking-[0.18em] text-accent uppercase">
-                Best value
+                The complete set
               </p>
               <h2 className="mt-4 font-heading text-xl leading-snug text-foreground md:text-2xl">
-                Get all six workbooks
+                All six workbooks, ${BUNDLE_PRICE_USD}
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:text-base">
-                Every capability in one bundle: storytelling, leadership,
+                Every skill in one set: storytelling, leadership,
                 executive presence, leadership through AI, critical thinking,
                 and emerging leaders.
               </p>
-              <div className="mt-5 flex flex-wrap items-center gap-4 text-xs text-muted-foreground">
-                <span>6 workbooks</span>
-                <span className="font-medium text-foreground">
-                  ${BUNDLE_PRICE_USD}
-                </span>
-                <span className="text-muted-foreground/70 line-through">$234</span>
-              </div>
             </div>
             <div className="shrink-0">
               <BuyWorkbookButton
                 bundle
                 priceUsd={BUNDLE_PRICE_USD}
                 checkoutConfigured={bundleConfigured}
-                label={`Get all six · $${BUNDLE_PRICE_USD}`}
+                label="Get the complete set"
               />
             </div>
           </div>
