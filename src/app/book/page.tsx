@@ -136,9 +136,8 @@ export default function BookPage() {
               <p>
                 This book grew out of the workshop I have taught and reshaped
                 for years, across North and South America, Europe, India, and
-                Asia Pacific. More than 800 people have been through it, and more
-                than 600 of them were interns, new graduates, and early-career
-                professionals.
+                Asia Pacific. More than 600 people have been through it, and more
+                than 400 of them were interns and university hires.
               </p>
               <p className="font-medium text-foreground">Rebecca Keen</p>
             </div>

@@ -78,8 +78,9 @@ export default function OrganizationsPage() {
       <section className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-24">
         <h2 className="section-title">Who it helps</h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-          More than 800 people have been through my program, from interns to
-          directors. I&apos;ve taught it across North and South America,
+          More than 600 people have been through my program, including more than
+          400 interns and university hires. They work in sales, customer
+          success, delivery consulting, and engineering. I&apos;ve taught it across North and South America,
           Europe, India, and Asia Pacific.
         </p>
         <dl className="mt-10 grid gap-8 md:grid-cols-3">

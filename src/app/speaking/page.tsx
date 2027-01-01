@@ -64,9 +64,8 @@ export default function SpeakingPage() {
             <p className="mt-7 max-w-2xl text-lg leading-relaxed text-hero-foreground/72 md:text-xl">
               Your people have great ideas. I teach them to find the one that
               matters, tell it as a story, and stop hiding behind their slides.
-              More than 800 people have been through my program,
-              including more than 600 interns, new graduates, and early-career
-              professionals. I&apos;ve taught it across North and South
+              More than 600 people have been through my program,
+              including more than 400 interns and university hires. I&apos;ve taught it across North and South
               America, Europe, India, and Asia Pacific.
             </p>
             <div className="mt-10"><AskAboutDates /></div>

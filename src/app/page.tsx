@@ -247,7 +247,7 @@ export default function Home() {
         <dl className="space-y-8 self-center">
           <div>
             <dt className="font-heading text-5xl text-foreground md:text-6xl">
-              800+
+              600+
             </dt>
             <dd className="mt-2 text-base text-muted-foreground">
               people have been through my program. I&apos;ve taught it across
@@ -256,12 +256,12 @@ export default function Home() {
           </div>
           <div>
             <dt className="font-heading text-5xl text-accent md:text-6xl">
-              600+
+              400+
             </dt>
             <dd className="mt-2 text-base text-muted-foreground">
-              of them were interns, new grads, and early-career professionals.
-              The rest were consultants, managers, directors, and account
-              teams.
+              of them were interns and university hires, across sales, customer
+              success, delivery consulting, and engineering. The rest were
+              further along, from consultants to directors.
             </dd>
           </div>
         </dl>
