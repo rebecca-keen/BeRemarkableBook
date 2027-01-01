@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 
 const title = "Professional Development for New Grads";
 const description =
-  "Professional development for new grads and early-career professionals: build the communication, presence, and human skills employers say new graduates are missing in the AI era. Free guides, workbooks, and coaching.";
+  "Professional development for new grads and early-career professionals: build the storytelling, communication, and presence nobody taught you in class.";
 
 export const metadata: Metadata = {
   title,
@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     canonical: `${siteConfig.url}/professional-development-for-new-grads`,
   },
   openGraph: {
+    images: [...siteConfig.ogImages],
     title: `${title} | Be Remarkable`,
     description,
     url: `${siteConfig.url}/professional-development-for-new-grads`,

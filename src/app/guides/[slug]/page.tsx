@@ -41,6 +41,7 @@ export async function generateMetadata({
       canonical: url,
     },
     openGraph: {
+    images: [...siteConfig.ogImages],
       title: `${guide.title} | Be Remarkable`,
       description: guide.description,
       url,
@@ -84,6 +85,15 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {guide.description}
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
+              <span>
+                By{" "}
+                <Link
+                  href="/about"
+                  className="font-medium text-foreground underline-offset-4 hover:underline"
+                >
+                  {siteConfig.author.name}
+                </Link>
+              </span>
               <span className="flex items-center gap-1.5">
                 <Clock className="size-4" aria-hidden="true" />
                 {guide.readingTimeMinutes} min read

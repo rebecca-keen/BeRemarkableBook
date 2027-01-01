@@ -7,13 +7,14 @@ import { guides } from "@/lib/guides";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Guides",
+  title: "Storytelling, Interview & Leadership Guides",
   description:
-    "Practical guides on storytelling, leadership, executive presence, leadership through AI, critical thinking, and emerging leaders. Free resources from Be Remarkable.",
+    "Free, practical guides by Rebecca Keen on storytelling, executive presence, leadership, critical thinking, working with AI, and your first 90 days on the job.",
   alternates: {
     canonical: `${siteConfig.url}/guides`,
   },
   openGraph: {
+    images: [...siteConfig.ogImages],
     title: "Guides | Be Remarkable",
     description:
       "Practical guides on professional development capabilities: storytelling, leadership, executive presence, and more.",

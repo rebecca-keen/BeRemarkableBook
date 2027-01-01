@@ -29,13 +29,14 @@ import {
 } from "@/lib/workbooks";
 
 export const metadata: Metadata = {
-  title: "Workbooks",
+  title: "Storytelling & Leadership Workbooks",
   description:
-    "Interactive, printable workbooks for storytelling, leadership, executive presence, leadership through AI, critical thinking, and emerging leaders. Apply what the free guides teach.",
+    "Printable workbooks with self-assessments, exercises, and action plans for storytelling, leadership, executive presence, AI, and critical thinking.",
   alternates: {
     canonical: `${siteConfig.url}/workbooks`,
   },
   openGraph: {
+    images: [...siteConfig.ogImages],
     title: "Workbooks | Be Remarkable",
     description:
       "Research-backed workbooks with exercises, worksheets, and action plans for every capability.",

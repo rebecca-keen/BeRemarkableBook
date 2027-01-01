@@ -1,17 +1,22 @@
 import type { Metadata } from "next";
 
 import { AskAboutDates, ProgramDetails } from "@/components/program-details";
+import { JsonLd } from "@/components/json-ld";
 import { ThreeWays } from "@/components/three-ways";
 import { siteConfig } from "@/lib/site-config";
+import { getProgramSchema } from "@/lib/structured-data";
 
 const description =
-  "Book Rebecca Keen to teach The Remarkable Presentation at your company, campus, or event, as a 5-day program of about 90 minutes a day, a workshop, or a talk.";
+  "Book Rebecca Keen to teach storytelling and presentation skills at your university, company, or event: a 5-day program, a workshop, or a talk.";
 
 export const metadata: Metadata = {
-  title: "Book Rebecca to Speak",
+  title: {
+    absolute: "Storytelling & Presentation Skills Speaker | Rebecca Keen",
+  },
   description,
   alternates: { canonical: `${siteConfig.url}/speaking` },
   openGraph: {
+    images: [...siteConfig.ogImages],
     title: "Book Rebecca Keen: The Remarkable Presentation",
     description,
     url: `${siteConfig.url}/speaking`,
@@ -52,11 +57,12 @@ const audiences = [
 export default function SpeakingPage() {
   return (
     <>
+      <JsonLd data={getProgramSchema("/speaking")} />
       <section className="bg-hero text-hero-foreground">
         <div className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-24">
           <div className="max-w-4xl">
             <p className="text-xs font-semibold tracking-[0.24em] text-accent uppercase">
-              The Remarkable Presentation
+              The Remarkable Presentation: storytelling and presentation skills
             </p>
             <h1 className="mt-6 font-heading text-4xl leading-[1.05] tracking-tight sm:text-5xl md:text-6xl">
               Teach your people to say it so the room remembers.

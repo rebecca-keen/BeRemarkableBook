@@ -7,6 +7,17 @@ export type FaqItem = {
   answer: string;
 };
 
+const personId = `${siteConfig.url}/about#rebecca-keen`;
+const bookId = `${siteConfig.url}/book#book`;
+
+/** Short reference that ties other entries back to the full Person entry. */
+const authorRef = {
+  "@type": "Person",
+  "@id": personId,
+  name: siteConfig.author.name,
+  url: `${siteConfig.url}/about`,
+};
+
 export function getOrganizationSchema() {
   return {
     "@context": "https://schema.org",
@@ -15,7 +26,7 @@ export function getOrganizationSchema() {
     url: siteConfig.url,
     email: siteConfig.email,
     description: siteConfig.description,
-    sameAs: [siteConfig.url],
+    founder: { "@id": personId },
   };
 }
 
@@ -31,14 +42,6 @@ export function getWebSiteSchema() {
       name: siteConfig.name,
       url: siteConfig.url,
     },
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${siteConfig.url}/?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
   };
 }
 
@@ -46,8 +49,9 @@ export function getPersonSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": personId,
     name: siteConfig.author.name,
-    url: siteConfig.url,
+    url: `${siteConfig.url}/about`,
     jobTitle: siteConfig.author.title,
     description: siteConfig.author.bio,
     knowsAbout: siteConfig.author.expertise,
@@ -60,26 +64,37 @@ export function getBookSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Book",
+    "@id": bookId,
     name: siteConfig.book.name,
     description: siteConfig.book.description,
-    url: siteConfig.url,
-    author: {
-      "@type": "Person",
-      name: siteConfig.author.name,
-      url: siteConfig.url,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: siteConfig.name,
-      url: siteConfig.url,
-    },
-    genre: [
-      "Professional Development",
-      "Communication Skills",
-      "Leadership",
-    ],
+    url: `${siteConfig.url}/book`,
+    author: authorRef,
+    genre: ["Communication Skills", "Presentation Skills", "Careers"],
     inLanguage: "en-US",
-    bookFormat: "https://schema.org/EBook",
+    ...(siteConfig.book.buyUrl ? {} : { creativeWorkStatus: "Forthcoming" }),
+  };
+}
+
+export function getProfileSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url: `${siteConfig.url}/about`,
+    mainEntity: getPersonSchema(),
+  };
+}
+
+/** The live program, described on the page found at `path`. */
+export function getProgramSchema(path: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "The Remarkable Presentation",
+    serviceType: "Storytelling and presentation skills training",
+    description:
+      "A 5-day storytelling and presentation skills program, about 90 minutes a day, for universities, interns, new hires, and teams. Also offered as a workshop or a talk.",
+    url: `${siteConfig.url}${path}`,
+    provider: authorRef,
   };
 }
 
@@ -109,11 +124,8 @@ export function getArticleSchema(guide: Guide) {
     url,
     datePublished: guide.publishedAt,
     dateModified: guide.publishedAt,
-    author: {
-      "@type": "Person",
-      name: siteConfig.author.name,
-      url: siteConfig.url,
-    },
+    image: `${siteConfig.url}/opengraph-image`,
+    author: authorRef,
     publisher: {
       "@type": "Organization",
       name: siteConfig.name,

@@ -17,7 +17,7 @@ const footerLinks = {
     { href: "/professional-development", label: "Professional development" },
     { href: "/guides", label: "Guides" },
     { href: "/#faq", label: "FAQ" },
-    { href: "/#about", label: "About" },
+    { href: "/about", label: "About" },
     { href: "/organizations", label: "For teams" },
   ],
   connect: [

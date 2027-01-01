@@ -1,18 +1,21 @@
 import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 
+import { JsonLd } from "@/components/json-ld";
 import { ThreeWays } from "@/components/three-ways";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
+import { getBookSchema } from "@/lib/structured-data";
 
 const description =
-  "Be Remarkable by Rebecca Keen: how to find your anchor, tell a story people remember, and stop burying great ideas in PowerPoint.";
+  "Be Remarkable, the book by Rebecca Keen: find your anchor, tell a story people remember, and stop burying great ideas in PowerPoint. Read the first chapter.";
 
 export const metadata: Metadata = {
-  title: "The Book",
+  title: { absolute: "Be Remarkable: The Book by Rebecca Keen" },
   description,
   alternates: { canonical: `${siteConfig.url}/book` },
   openGraph: {
+    images: [...siteConfig.ogImages],
     title: "Be Remarkable: The Book",
     description,
     url: `${siteConfig.url}/book`,
@@ -68,6 +71,7 @@ export default function BookPage() {
 
   return (
     <>
+      <JsonLd data={getBookSchema()} />
       <section className="bg-hero text-hero-foreground">
         <div className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-24">
           <p className="text-xs font-semibold tracking-[0.24em] text-accent uppercase">
@@ -77,7 +81,7 @@ export default function BookPage() {
             You have great things to say. Stop burying them in PowerPoint.
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed text-hero-foreground/72 md:text-xl">
-            Be Remarkable shows you how to find your anchor, the one idea that
+            Be Remarkable, my book on storytelling and presenting, shows you how to find your anchor, the one idea that
             holds your whole story in place, and be the person they are still
             talking about after you leave the room.
           </p>

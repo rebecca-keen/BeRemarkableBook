@@ -13,7 +13,7 @@ const navLinks = [
   { href: "/speaking", label: "Speaking" },
   { href: "/guides", label: "Guides" },
   { href: "/organizations", label: "For teams" },
-  { href: "/#about", label: "About" },
+  { href: "/about", label: "About" },
 ];
 
 export function SiteHeader() {

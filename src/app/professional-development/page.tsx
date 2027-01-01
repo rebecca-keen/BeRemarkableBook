@@ -8,13 +8,14 @@ import { siteConfig } from "@/lib/site-config";
 
 const title = "Professional Development for the AI Age";
 const description =
-  "Professional development for the AI age: build the storytelling, leadership, executive presence, and critical thinking skills AI can't replace. Free guides, workbooks, and coaching for professionals at every career stage.";
+  "Professional development for the AI age: build the storytelling, leadership, executive presence, and critical thinking skills AI can't replace.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: `${siteConfig.url}/professional-development` },
   openGraph: {
+    images: [...siteConfig.ogImages],
     title: `${title} | Be Remarkable`,
     description,
     url: `${siteConfig.url}/professional-development`,

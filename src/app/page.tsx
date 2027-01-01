@@ -228,11 +228,19 @@ export default function Home() {
               learn this.
             </p>
           </div>
+          <p className="mt-6 text-base">
+            <a
+              href="/about"
+              className="font-medium text-foreground underline underline-offset-4 hover:text-accent"
+            >
+              More about me
+            </a>
+          </p>
           <Button
             asChild
             variant="outline"
             size="lg"
-            className="mt-8 rounded-md"
+            className="mt-6 rounded-md"
           >
             <a
               href={siteConfig.author.linkedin}

@@ -8,9 +8,9 @@ import { countChapterWords, getBookChapterBySlug } from "@/lib/book";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Chapter 1",
+  title: "Chapter 1: Worthy of Attention",
   description:
-    "Read Chapter 1 of Be Remarkable, free. A guide to developing the human skills AI cannot replace.",
+    "Read the first chapter of Be Remarkable by Rebecca Keen, free. Why good work does not speak for itself, and how to become someone people remember.",
   alternates: {
     canonical: `${siteConfig.url}/book/chapter-1`,
   },

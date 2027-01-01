@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
 
 import { AskAboutDates, ProgramDetails } from "@/components/program-details";
+import { JsonLd } from "@/components/json-ld";
 import { ThreeWays } from "@/components/three-ways";
 import { siteConfig } from "@/lib/site-config";
+import { getProgramSchema } from "@/lib/structured-data";
 
 const description =
-  "The Remarkable Presentation for teams: a 5-day storytelling and presentation program, about 90 minutes a day, taught at your workplace by Rebecca Keen.";
+  "Presentation skills and storytelling training for teams, interns, and new hires. A 5-day workshop, about 90 minutes a day, taught live by Rebecca Keen.";
 
 export const metadata: Metadata = {
-  title: "For Teams: The 5-Day Program",
+  title: "5-Day Presentation Skills Workshop for Teams",
   description,
   alternates: { canonical: `${siteConfig.url}/organizations` },
   openGraph: {
+    images: [...siteConfig.ogImages],
     title: "The Remarkable Presentation for Teams",
     description,
     url: `${siteConfig.url}/organizations`,
@@ -43,10 +46,11 @@ const groups = [
 export default function OrganizationsPage() {
   return (
     <>
+      <JsonLd data={getProgramSchema("/organizations")} />
       <section className="bg-hero text-hero-foreground">
         <div className="mx-auto max-w-6xl px-6 py-16 md:px-8 md:py-24">
           <p className="text-xs font-semibold tracking-[0.24em] text-accent uppercase">
-            For teams
+            Presentation skills training for teams
           </p>
           <h1 className="mt-6 max-w-4xl font-heading text-4xl leading-[1.05] tracking-tight sm:text-5xl md:text-6xl">
             Your team has the answer. Make sure the room hears it.

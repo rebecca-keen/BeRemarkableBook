@@ -44,6 +44,7 @@ export async function generateMetadata({
       canonical: url,
     },
     openGraph: {
+    images: [...siteConfig.ogImages],
       title: `${workbook.title} | Be Remarkable`,
       description: workbook.description,
       url,
