@@ -25,6 +25,11 @@ const faqItems: FaqItem[] = [
       "Read the free chapter, then the free storytelling guide. If you have an interview coming up, the Storytelling Workbook gives you exercises to prepare your own stories.",
   },
   {
+    question: "What if everyone else's slides are packed with details?",
+    answer:
+      "This is the question I get asked most, everywhere I teach. Start with a baby step. Keep the template everybody knows, take some of the content out, and let people listen to you instead of reading. Once they see what good looks like, it gets easier.",
+  },
+  {
     question: "Can you teach this at my university or company?",
     answer:
       "Yes. I teach The Remarkable Presentation as a 5-day program, about 90 minutes a day. I can also do a single workshop or a talk. Tell me about your group and I will put together a quote.",
@@ -246,7 +251,8 @@ export default function Home() {
               800+
             </dt>
             <dd className="mt-2 text-base text-muted-foreground">
-              people have been through my program
+              people have been through my program. I&apos;ve taught it across
+              North and South America, Europe, India, and Asia Pacific.
             </dd>
           </div>
           <div>

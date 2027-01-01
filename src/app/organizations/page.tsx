@@ -79,7 +79,8 @@ export default function OrganizationsPage() {
         <h2 className="section-title">Who it helps</h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
           More than 800 people have been through my program, from interns to
-          directors.
+          directors. I&apos;ve taught it across North and South America,
+          Europe, India, and Asia Pacific.
         </p>
         <dl className="mt-10 grid gap-8 md:grid-cols-3">
           {groups.map((group) => (

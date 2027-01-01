@@ -90,6 +90,35 @@ export function ProgramDetails() {
           </div>
         </div>
       </section>
+
+      <section className="border-b border-border/70">
+        <div className="mx-auto grid max-w-6xl gap-8 px-6 py-16 md:px-8 md:py-24 lg:grid-cols-2 lg:gap-20">
+          <div>
+            <p className="section-label">The question I get asked most</p>
+            <h2 className="section-title mt-4">
+              &ldquo;What if the other teams expect slides to look the way they
+              always have?&rdquo;
+            </h2>
+          </div>
+          <div className="space-y-5 text-base leading-relaxed text-muted-foreground md:text-lg">
+            <p>
+              I hear it in every region I teach. People have done it their way
+              for years. Every detail goes on the slide, and that&apos;s what
+              they think good looks like.
+            </p>
+            <p>
+              Changing that is change management, and it doesn&apos;t happen
+              overnight. So I teach baby steps. Pull some of the content out.
+              Use the slide for the key points that lead back to your main idea.
+              Let the audience listen to you.
+            </p>
+            <p className="font-medium text-foreground">
+              I show people what good looks like. Even a couple of small changes
+              that put the focus on the speaker make a huge difference.
+            </p>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
